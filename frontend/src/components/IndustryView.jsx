@@ -2,17 +2,18 @@ import { useState } from 'react'
 import { fetchApi, imgSrc } from '../hooks/useApi'
 import { t, industryLabel, productName, productCategory } from '../i18n'
 
+// Keys must match the Title Case strings returned by the API (e.g. 'Automotive', not 'automotive')
 const INDUSTRY_ICONS = {
-  'automotive': '🚗', 'electronics': '💻', 'aerospace': '✈️',
-  'general manufacturing': '🏭', 'heavy industry': '⚙️',
-  'warehouse': '📦', 'logistics': '🚛',
-  'precision assembly': '🔬', 'precision': '🔬',
-  'delicate assembly': '🔧', 'industrial assembly': '🏗️',
-  'heavy handling': '💪', 'maintenance': '🛠️',
-  'automation': '🤖', 'assembly': '🔩',
-  'quality control': '✅', 'aviation': '✈️',
-  'high-volume manufacturing': '📊',
-  'specialized manufacturing': '⚙️',
+  'Automotive': '🚗', 'Electronics': '💻', 'Aerospace': '✈️',
+  'General Manufacturing': '🏭', 'Heavy Industry': '⚙️',
+  'Warehouse': '📦', 'Logistics': '🚛',
+  'Precision Assembly': '🔬', 'Precision': '🔬',
+  'Delicate Assembly': '🔧', 'Industrial Assembly': '🏗️',
+  'Heavy Handling': '💪', 'Maintenance': '🛠️',
+  'Automation': '🤖', 'Assembly': '🔩',
+  'Quality Control': '✅', 'Aviation': '✈️',
+  'High-Volume Manufacturing': '📊',
+  'Specialized Manufacturing': '⚙️',
 }
 
 export default function IndustryView({ lang, industries, brandColors, onProductClick }) {

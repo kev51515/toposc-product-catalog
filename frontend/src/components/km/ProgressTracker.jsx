@@ -145,7 +145,7 @@ export default function ProgressTracker({ lang, products, brands, categories, pr
               .map((item, i) => (
                 <div key={i} className="timeline-item">
                   <span className="timeline-icon">
-                    {item.type === 'quiz' ? '—' : item.type === 'flashcard' ? '—' : '—'}
+                    {item.type === 'quiz' ? '📝' : item.type === 'flashcard' ? '🃏' : '⚡'}
                   </span>
                   <span className="timeline-desc">
                     {item.type === 'quiz' && `${t(lang, 'kmTabQuiz')}: ${item.score}/${item.total}`}

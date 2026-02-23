@@ -32,7 +32,7 @@ fi
 # Download product images if not cached yet
 if [ ! -d data/images ] || [ $(ls data/images 2>/dev/null | wc -l) -lt 10 ]; then
     echo "Downloading product images (first run)..."
-    python3 download_images.py
+    python3 backend/download_images.py
 fi
 
 echo ""

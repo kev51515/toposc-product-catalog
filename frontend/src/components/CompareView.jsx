@@ -11,9 +11,12 @@ export default function CompareView({ lang, compareList, onRemove, onClear, bran
     )
   }
 
+  // Collect spec keys from both legacy `specs` and the richer `specs_table_zh`
+  // so the comparison table stays in sync with what ProductModal shows.
   const allSpecKeys = new Set()
   compareList.forEach(p => {
     Object.keys(p.specs || {}).forEach(k => allSpecKeys.add(k))
+    Object.keys(p.specs_table_zh || {}).forEach(k => allSpecKeys.add(k))
   })
 
   return (

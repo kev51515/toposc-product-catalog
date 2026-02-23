@@ -1,15 +1,7 @@
 import { useState, useMemo } from 'react'
 import { imgSrc } from '../../hooks/useApi'
 import { t, productName, productDesc, productSpecs, productTags, productIndustries, tSpec } from '../../i18n'
-
-function shuffleArray(arr) {
-  const a = [...arr]
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]]
-  }
-  return a
-}
+import { shuffleArray } from '../../utils/shuffle'
 
 export default function Flashcards({ lang, products, brandColors, progress, onProgress }) {
   const [filterBrand, setFilterBrand] = useState('')
@@ -44,14 +36,14 @@ export default function Flashcards({ lang, products, brandColors, progress, onPr
 
     if (currentIdx + 1 >= deck.length) {
       // Deck finished
-      const fcHistory = progress?.flashcards?.history || []
-      fcHistory.push({
+      const newEntry = {
         date: Date.now(),
         known: known.length + (knew ? 1 : 0),
         unknown: unknown.length + (knew ? 0 : 1),
         total: deck.length,
         brand: filterBrand || 'all'
-      })
+      }
+      const fcHistory = [...(progress?.flashcards?.history || []), newEntry]
       onProgress({ history: fcHistory })
       setDeckStarted(false)
     } else {

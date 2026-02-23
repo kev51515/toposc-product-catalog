@@ -1,15 +1,7 @@
 import { useState, useMemo } from 'react'
 import { imgSrc } from '../../hooks/useApi'
 import { t, productName, productSpecs, tSpec } from '../../i18n'
-
-function shuffleArray(arr) {
-  const a = [...arr]
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]]
-  }
-  return a
-}
+import { shuffleArray } from '../../utils/shuffle'
 
 function generateChallenges(products, lang, count = 8) {
   if (products.length < 3) return []
@@ -123,8 +115,7 @@ export default function SpecChallenge({ lang, products, brandColors, progress, o
   const nextChallenge = () => {
     if (currentIdx + 1 >= challenges.length) {
       setFinished(true)
-      const chHistory = progress?.challenge?.history || []
-      chHistory.push({ date: Date.now(), score, total: challenges.length })
+      const chHistory = [...(progress?.challenge?.history || []), { date: Date.now(), score, total: challenges.length }]
       onProgress({ history: chHistory })
     } else {
       setCurrentIdx(c => c + 1)

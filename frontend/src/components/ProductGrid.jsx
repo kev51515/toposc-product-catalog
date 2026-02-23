@@ -25,7 +25,7 @@ export default function ProductGrid({ lang, products, loading, brandColors, onPr
               <div className="card-brand" style={{ color: brandColor }}>{product.brand}</div>
               <h4 className="card-model">{product.model}</h4>
               <p className="card-name">{productName(lang, product)}</p>
-              <p className="card-desc">{desc.substring(0, 80)}...</p>
+              <p className="card-desc">{desc.length > 80 ? desc.substring(0, 80) + '…' : desc}</p>
               <div className="card-tags">
                 {indTags.slice(0, 3).map(tag => (
                   <span key={tag} className="tag-industry">{tag}</span>

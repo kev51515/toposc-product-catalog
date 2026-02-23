@@ -1,15 +1,7 @@
 import { useState, useMemo, useCallback } from 'react'
 import { imgSrc } from '../../hooks/useApi'
 import { t, productName, productDesc, productSpecs, tSpec } from '../../i18n'
-
-function shuffleArray(arr) {
-  const a = [...arr]
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]]
-  }
-  return a
-}
+import { shuffleArray } from '../../utils/shuffle'
 
 function generateQuestions(products, lang, count = 10) {
   if (products.length < 4) return []
@@ -156,14 +148,14 @@ export default function QuizSystem({ lang, products, brands, categories, brandCo
     if (currentQ + 1 >= questions.length) {
       setQuizFinished(true)
       // Save quiz result
-      const quizHistory = progress?.quiz?.history || []
-      quizHistory.push({
+      const newEntry = {
         date: Date.now(),
         score: score + (selected === questions[currentQ]?.answer ? 0 : 0), // already counted
         total: questions.length,
         brand: quizBrand || 'all',
         category: quizCategory || 'all'
-      })
+      }
+      const quizHistory = [...(progress?.quiz?.history || []), newEntry]
       onProgress({ history: quizHistory, totalQuizzes: quizHistory.length })
     } else {
       setCurrentQ(c => c + 1)
