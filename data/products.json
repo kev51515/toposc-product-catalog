@@ -1,0 +1,5798 @@
+[
+  {
+    "id": "IR-ELIFT-EIS",
+    "brand": "Ingersoll Rand",
+    "category": "人體工學搬運系統",
+    "category_en": "Ergonomic Handling Systems",
+    "subcategory": "電動智能平衡吊車",
+    "subcategory_en": "Electric Smart Balance Hoists",
+    "model": "E-LIFT EIS",
+    "name_zh": "E-LIFT EIS 電動智能平衡吊車",
+    "description": "Intelligent electric balance hoist system with advanced load-sensing technology for ergonomic material handling in manufacturing environments",
+    "specs": {
+      "type": "electric",
+      "technology": "smart balance",
+      "application": "overhead lifting"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-ir-balancers-eis",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~158/product~194/IR-elift-eis-324.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "electric hoist",
+      "balance",
+      "smart",
+      "ergonomic",
+      "lifting",
+      "intelligent",
+      "電動平衡吊車",
+      "智能提升"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "automotive",
+      "aerospace",
+      "electronics",
+      "heavy industry"
+    ],
+    "description_zh": "Ingersoll Rand E-LIFT EIS 電動智能平衡吊車，搭載先進負載感應技術，專為製造環境中的人體工學物料搬運而設計。",
+    "specs_zh": {
+      "type": "電動",
+      "technology": "智能平衡",
+      "application": "高架提升"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "電動吊車",
+      "平衡",
+      "智能",
+      "人體工學",
+      "提升",
+      "智慧型",
+      "電動平衡吊車",
+      "智能提升"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "汽車製造",
+      "航太工業",
+      "電子組裝",
+      "重工業"
+    ]
+  },
+  {
+    "id": "IR-ELIFT-ERS",
+    "brand": "Ingersoll Rand",
+    "category": "人體工學搬運系統",
+    "category_en": "Ergonomic Handling Systems",
+    "subcategory": "電動智能平衡吊車",
+    "subcategory_en": "Electric Smart Balance Hoists",
+    "model": "E-LIFT ERS",
+    "name_zh": "E-LIFT ERS 電動智能平衡吊車",
+    "description": "Electric smart balance hoist with ergonomic design for repetitive lifting tasks and material handling applications",
+    "specs": {
+      "type": "electric",
+      "technology": "smart balance",
+      "application": "overhead lifting"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-ir-balancers-ers",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~158/product~194/IR-elift-ers-324.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "electric hoist",
+      "balance",
+      "smart",
+      "ergonomic",
+      "lifting",
+      "intelligent",
+      "電動平衡吊車"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "automotive",
+      "electronics",
+      "heavy industry"
+    ],
+    "description_zh": "Ingersoll Rand E-LIFT ERS 電動智能平衡吊車，具備人體工學設計，提供操作者安全舒適的精密負載操控。",
+    "specs_zh": {
+      "type": "電動",
+      "technology": "智能平衡",
+      "application": "高架提升"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "電動吊車",
+      "平衡",
+      "智能",
+      "人體工學",
+      "提升",
+      "智慧型",
+      "電動平衡吊車"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "汽車製造",
+      "電子組裝",
+      "重工業"
+    ]
+  },
+  {
+    "id": "IR-ELIFT-ESP",
+    "brand": "Ingersoll Rand",
+    "category": "人體工學搬運系統",
+    "category_en": "Ergonomic Handling Systems",
+    "subcategory": "電動智能平衡吊車",
+    "subcategory_en": "Electric Smart Balance Hoists",
+    "model": "E-LIFT ESP",
+    "name_zh": "E-LIFT ESP 電動智能平衡吊車",
+    "description": "Professional-grade electric smart balance hoist system designed for high-frequency lifting operations with precision load control",
+    "specs": {
+      "type": "electric",
+      "technology": "smart balance",
+      "application": "overhead lifting"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-ir-balancers-esp",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~158/product~194/IR-elift-esp-324.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "electric hoist",
+      "balance",
+      "smart",
+      "professional grade",
+      "lifting",
+      "intelligent",
+      "電動平衡吊車"
+    ],
+    "industry_tags": [
+      "automotive",
+      "aerospace",
+      "heavy industry",
+      "general manufacturing"
+    ],
+    "description_zh": "Ingersoll Rand E-LIFT ESP 電動智能平衡吊車，整合智慧感測與自動平衡功能，適用於重複性物料搬運作業。",
+    "specs_zh": {
+      "type": "電動",
+      "technology": "智能平衡",
+      "application": "高架提升"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "電動吊車",
+      "平衡",
+      "智能",
+      "professional grade",
+      "提升",
+      "智慧型",
+      "電動平衡吊車"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "航太工業",
+      "重工業",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "IR-ELIFT-ERP",
+    "brand": "Ingersoll Rand",
+    "category": "人體工學搬運系統",
+    "category_en": "Ergonomic Handling Systems",
+    "subcategory": "電動智能平衡吊車",
+    "subcategory_en": "Electric Smart Balance Hoists",
+    "model": "E-LIFT ERP",
+    "name_zh": "E-LIFT ERP 電動智能平衡吊車",
+    "description": "Compact electric smart balance hoist for constrained workspace environments with advanced ergonomic features",
+    "specs": {
+      "type": "electric",
+      "technology": "smart balance",
+      "application": "overhead lifting"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-ir-balancers-erp",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~158/product~194/IR-elift-erp-324.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "electric hoist",
+      "balance",
+      "compact",
+      "smart",
+      "ergonomic",
+      "lifting",
+      "電動平衡吊車"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "automotive",
+      "electronics",
+      "precision assembly"
+    ],
+    "description_zh": "Ingersoll Rand E-LIFT ERP 電動智能平衡吊車，配備可程式化控制系統，可依生產需求客製化搬運流程。",
+    "specs_zh": {
+      "type": "電動",
+      "technology": "智能平衡",
+      "application": "高架提升"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "電動吊車",
+      "平衡",
+      "緊湊型",
+      "智能",
+      "人體工學",
+      "提升",
+      "電動平衡吊車"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "汽車製造",
+      "電子組裝",
+      "精密組裝"
+    ]
+  },
+  {
+    "id": "IR-ZEROGRAV-20",
+    "brand": "Ingersoll Rand",
+    "category": "人體工學搬運系統",
+    "category_en": "Ergonomic Handling Systems",
+    "subcategory": "氣動平衡吊車",
+    "subcategory_en": "Pneumatic Balance Hoists",
+    "model": "Zero Gravity 2.0",
+    "name_zh": "Zero Gravity 氣動平衡吊車 2.0",
+    "description": "Advanced pneumatic balance hoist system providing zero-gravity lifting experience for ergonomic material handling",
+    "specs": {
+      "type": "pneumatic",
+      "technology": "zero gravity balance",
+      "application": "overhead lifting"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-ir-zero-gravity",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~158/IR-balancer-500x334.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "pneumatic hoist",
+      "balance",
+      "zero gravity",
+      "air powered",
+      "ergonomic",
+      "lifting",
+      "氣動平衡吊車"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "automotive",
+      "heavy industry",
+      "maintenance"
+    ],
+    "description_zh": "Zero Gravity 氣動平衡吊車 2.0",
+    "specs_zh": {
+      "type": "氣動",
+      "technology": "zero gravity balance",
+      "application": "高架提升"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "氣動吊車",
+      "平衡",
+      "zero gravity",
+      "air powered",
+      "人體工學",
+      "提升",
+      "氣動平衡吊車"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "汽車製造",
+      "重工業",
+      "維修保養"
+    ]
+  },
+  {
+    "id": "IR-ZEROGRAV-EA",
+    "brand": "Ingersoll Rand",
+    "category": "人體工學搬運系統",
+    "category_en": "Ergonomic Handling Systems",
+    "subcategory": "氣動平衡吊車",
+    "subcategory_en": "Pneumatic Balance Hoists",
+    "model": "Zero Gravity EA Series",
+    "name_zh": "Zero Gravity EA系列 氣動平衡吊車",
+    "description": "EA series pneumatic balance hoist featuring advanced air pressure regulation and load compensation technology",
+    "specs": {
+      "type": "pneumatic",
+      "series": "EA",
+      "technology": "zero gravity balance",
+      "application": "overhead lifting"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-ir-zero-gravity",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~158/IR-balancer-500x334.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "pneumatic",
+      "EA series",
+      "zero gravity",
+      "balance",
+      "air powered",
+      "氣動平衡吊車"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "automotive",
+      "heavy industry"
+    ],
+    "description_zh": "Zero Gravity EA系列 氣動平衡吊車",
+    "specs_zh": {
+      "type": "氣動",
+      "series": "EA",
+      "technology": "zero gravity balance",
+      "application": "高架提升"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "氣動",
+      "EA series",
+      "zero gravity",
+      "平衡",
+      "air powered",
+      "氣動平衡吊車"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "汽車製造",
+      "重工業"
+    ]
+  },
+  {
+    "id": "IR-ZEROGRAV-B",
+    "brand": "Ingersoll Rand",
+    "category": "人體工學搬運系統",
+    "category_en": "Ergonomic Handling Systems",
+    "subcategory": "氣動平衡吊車",
+    "subcategory_en": "Pneumatic Balance Hoists",
+    "model": "Zero Gravity B Series",
+    "name_zh": "Zero Gravity B系列 氣動平衡吊車",
+    "description": "B series pneumatic balance hoist designed for general manufacturing and material handling operations",
+    "specs": {
+      "type": "pneumatic",
+      "series": "B",
+      "technology": "zero gravity balance",
+      "application": "overhead lifting"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-ir-zero-gravity",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~158/IR-balancer-500x334.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "pneumatic",
+      "B series",
+      "zero gravity",
+      "balance",
+      "氣動平衡吊車"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "automotive",
+      "heavy industry"
+    ],
+    "description_zh": "Zero Gravity B系列 氣動平衡吊車",
+    "specs_zh": {
+      "type": "氣動",
+      "series": "B",
+      "technology": "zero gravity balance",
+      "application": "高架提升"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "氣動",
+      "B series",
+      "zero gravity",
+      "平衡",
+      "氣動平衡吊車"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "汽車製造",
+      "重工業"
+    ]
+  },
+  {
+    "id": "IR-ZEROGRAV-ZA",
+    "brand": "Ingersoll Rand",
+    "category": "人體工學搬運系統",
+    "category_en": "Ergonomic Handling Systems",
+    "subcategory": "氣動平衡吊車",
+    "subcategory_en": "Pneumatic Balance Hoists",
+    "model": "Zero Gravity ZA Series",
+    "name_zh": "Zero Gravity ZA系列 氣動平衡吊車",
+    "description": "ZA series pneumatic balance hoist with enhanced ergonomics and precision load control capabilities",
+    "specs": {
+      "type": "pneumatic",
+      "series": "ZA",
+      "technology": "zero gravity balance",
+      "application": "overhead lifting"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-ir-zero-gravity",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~158/IR-balancer-500x334.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "pneumatic",
+      "ZA series",
+      "zero gravity",
+      "balance",
+      "氣動平衡吊車"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "automotive",
+      "heavy industry"
+    ],
+    "description_zh": "Zero Gravity ZA系列 氣動平衡吊車",
+    "specs_zh": {
+      "type": "氣動",
+      "series": "ZA",
+      "technology": "zero gravity balance",
+      "application": "高架提升"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "氣動",
+      "ZA series",
+      "zero gravity",
+      "平衡",
+      "氣動平衡吊車"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "汽車製造",
+      "重工業"
+    ]
+  },
+  {
+    "id": "IR-SPRING-BALANCER",
+    "brand": "Ingersoll Rand",
+    "category": "人體工學搬運系統",
+    "category_en": "Ergonomic Handling Systems",
+    "subcategory": "彈簧平衡器",
+    "subcategory_en": "Spring Balancers",
+    "model": "Spring Balancer Series",
+    "name_zh": "彈簧平衡器系列",
+    "description": "Mechanical spring balancer system for overhead tool and material suspension with simple maintenance-free operation",
+    "specs": {
+      "type": "mechanical",
+      "technology": "spring balance",
+      "application": "tool suspension"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-ir-spring-balancer",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~158/product~213/IR-spring-balancer-all-500x324.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "spring balancer",
+      "mechanical",
+      "suspension",
+      "maintenance-free",
+      "彈簧平衡器"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "automotive",
+      "maintenance"
+    ],
+    "description_zh": "彈簧平衡器系列",
+    "specs_zh": {
+      "type": "mechanical",
+      "technology": "spring balance",
+      "application": "tool suspension"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "彈簧平衡器",
+      "mechanical",
+      "懸吊",
+      "maintenance-free",
+      "彈簧平衡器"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "汽車製造",
+      "維修保養"
+    ]
+  },
+  {
+    "id": "3ARM-SMARTCONTROL",
+    "brand": "3arm",
+    "category": "無重力手臂",
+    "category_en": "Zero-Gravity Arms",
+    "subcategory": "SmartControl",
+    "subcategory_en": "SmartControl Encoder",
+    "model": "SmartControl",
+    "name_zh": "SmartControl編碼器",
+    "description": "Intelligent encoder system for 3arm zero-gravity arms enabling precise load monitoring and digital control integration",
+    "specs": {
+      "type": "encoder",
+      "technology": "smart control",
+      "compatibility": "3arm series"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-3arm-smartcontrol",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~145/smartcontrol/3arm-Smartcontrol-1.webp",
+    "tags": [
+      "3arm",
+      "SmartControl",
+      "encoder",
+      "zero gravity",
+      "digital control",
+      "intelligent",
+      "編碼器"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "automation",
+      "precision assembly",
+      "electronics"
+    ],
+    "description_zh": "SmartControl編碼器",
+    "specs_zh": {
+      "type": "encoder",
+      "technology": "智慧控制",
+      "compatibility": "3arm series"
+    },
+    "tags_zh": [
+      "3arm",
+      "SmartControl",
+      "encoder",
+      "zero gravity",
+      "digital control",
+      "智慧型",
+      "編碼器"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "自動化產業",
+      "精密組裝",
+      "電子組裝"
+    ]
+  },
+  {
+    "id": "3ARM-S0",
+    "brand": "3arm",
+    "category": "無重力手臂",
+    "category_en": "Zero-Gravity Arms",
+    "subcategory": "Series",
+    "subcategory_en": "3arm Series",
+    "model": "Series 0",
+    "name_zh": "Series 0 無重力手臂",
+    "description": "Lightweight zero-gravity arm system ideal for small load handling and precision assembly applications",
+    "specs": {
+      "type": "zero-gravity arm",
+      "series": "0",
+      "load_capacity": "light",
+      "application": "precision handling"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-3arm-s0",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~145/S0/3arm-S0-1-2.webp",
+    "tags": [
+      "3arm",
+      "Series 0",
+      "zero gravity",
+      "lightweight",
+      "precision",
+      "arm",
+      "無重力手臂"
+    ],
+    "industry_tags": [
+      "electronics",
+      "precision assembly",
+      "general manufacturing"
+    ],
+    "description_zh": "Series 0 無重力手臂",
+    "specs_zh": {
+      "type": "無重力手臂",
+      "series": "0",
+      "load_capacity": "輕型",
+      "application": "precision handling"
+    },
+    "tags_zh": [
+      "3arm",
+      "Series 0",
+      "zero gravity",
+      "輕量型",
+      "精密",
+      "arm",
+      "無重力手臂"
+    ],
+    "industry_tags_zh": [
+      "電子組裝",
+      "精密組裝",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "3ARM-S1",
+    "brand": "3arm",
+    "category": "無重力手臂",
+    "category_en": "Zero-Gravity Arms",
+    "subcategory": "Series",
+    "subcategory_en": "3arm Series",
+    "model": "Series 1",
+    "name_zh": "Series 1 無重力手臂",
+    "description": "Compact zero-gravity arm for medium load applications with excellent maneuverability in tight workspaces",
+    "specs": {
+      "type": "zero-gravity arm",
+      "series": "1",
+      "load_capacity": "medium",
+      "application": "overhead lifting"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-3arm-s1",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~145/S1/3arm-s1-1.webp",
+    "tags": [
+      "3arm",
+      "Series 1",
+      "zero gravity",
+      "compact",
+      "medium load",
+      "arm",
+      "無重力手臂"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "automotive",
+      "precision assembly"
+    ],
+    "description_zh": "Series 1 無重力手臂",
+    "specs_zh": {
+      "type": "無重力手臂",
+      "series": "1",
+      "load_capacity": "中型",
+      "application": "高架提升"
+    },
+    "tags_zh": [
+      "3arm",
+      "Series 1",
+      "zero gravity",
+      "緊湊型",
+      "medium load",
+      "arm",
+      "無重力手臂"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "汽車製造",
+      "精密組裝"
+    ]
+  },
+  {
+    "id": "3ARM-S2",
+    "brand": "3arm",
+    "category": "無重力手臂",
+    "category_en": "Zero-Gravity Arms",
+    "subcategory": "Series",
+    "subcategory_en": "3arm Series",
+    "model": "Series 2",
+    "name_zh": "Series 2 無重力手臂",
+    "description": "Mid-range zero-gravity arm system providing balanced load capacity and reach for diverse manufacturing applications",
+    "specs": {
+      "type": "zero-gravity arm",
+      "series": "2",
+      "load_capacity": "medium-heavy",
+      "application": "overhead lifting"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-3arm-s2",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~145/S2/3arm-s2-1.webp",
+    "tags": [
+      "3arm",
+      "Series 2",
+      "zero gravity",
+      "mid-range",
+      "versatile",
+      "arm",
+      "無重力手臂"
+    ],
+    "industry_tags": [
+      "automotive",
+      "general manufacturing",
+      "heavy industry"
+    ],
+    "description_zh": "Series 2 無重力手臂",
+    "specs_zh": {
+      "type": "無重力手臂",
+      "series": "2",
+      "load_capacity": "medium-heavy",
+      "application": "高架提升"
+    },
+    "tags_zh": [
+      "3arm",
+      "Series 2",
+      "zero gravity",
+      "mid-range",
+      "versatile",
+      "arm",
+      "無重力手臂"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "一般製造業",
+      "重工業"
+    ]
+  },
+  {
+    "id": "3ARM-S3",
+    "brand": "3arm",
+    "category": "無重力手臂",
+    "category_en": "Zero-Gravity Arms",
+    "subcategory": "Series",
+    "subcategory_en": "3arm Series",
+    "model": "Series 3",
+    "name_zh": "Series 3 無重力手臂",
+    "description": "Heavy-duty zero-gravity arm designed for robust industrial lifting and material handling operations",
+    "specs": {
+      "type": "zero-gravity arm",
+      "series": "3",
+      "load_capacity": "heavy",
+      "application": "overhead lifting"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-3arm-s3",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~145/S3/3arm-s3-1.webp",
+    "tags": [
+      "3arm",
+      "Series 3",
+      "zero gravity",
+      "heavy duty",
+      "industrial",
+      "arm",
+      "無重力手臂"
+    ],
+    "industry_tags": [
+      "heavy industry",
+      "automotive",
+      "aerospace"
+    ],
+    "description_zh": "Series 3 無重力手臂",
+    "specs_zh": {
+      "type": "無重力手臂",
+      "series": "3",
+      "load_capacity": "重型",
+      "application": "高架提升"
+    },
+    "tags_zh": [
+      "3arm",
+      "Series 3",
+      "zero gravity",
+      "heavy duty",
+      "工業用",
+      "arm",
+      "無重力手臂"
+    ],
+    "industry_tags_zh": [
+      "重工業",
+      "汽車製造",
+      "航太工業"
+    ]
+  },
+  {
+    "id": "3ARM-S4",
+    "brand": "3arm",
+    "category": "無重力手臂",
+    "category_en": "Zero-Gravity Arms",
+    "subcategory": "Series",
+    "subcategory_en": "3arm Series",
+    "model": "Series 4",
+    "name_zh": "Series 4 無重力手臂",
+    "description": "Professional zero-gravity arm system for demanding industrial environments with enhanced durability",
+    "specs": {
+      "type": "zero-gravity arm",
+      "series": "4",
+      "load_capacity": "heavy",
+      "application": "industrial lifting"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-3arm-s4",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~145/S4/3arm-s4-1.webp",
+    "tags": [
+      "3arm",
+      "Series 4",
+      "zero gravity",
+      "professional",
+      "heavy duty",
+      "arm",
+      "無重力手臂"
+    ],
+    "industry_tags": [
+      "heavy industry",
+      "aerospace",
+      "automotive"
+    ],
+    "description_zh": "Series 4 無重力手臂",
+    "specs_zh": {
+      "type": "無重力手臂",
+      "series": "4",
+      "load_capacity": "重型",
+      "application": "工業提升"
+    },
+    "tags_zh": [
+      "3arm",
+      "Series 4",
+      "zero gravity",
+      "專業級",
+      "heavy duty",
+      "arm",
+      "無重力手臂"
+    ],
+    "industry_tags_zh": [
+      "重工業",
+      "航太工業",
+      "汽車製造"
+    ]
+  },
+  {
+    "id": "3ARM-S6",
+    "brand": "3arm",
+    "category": "無重力手臂",
+    "category_en": "Zero-Gravity Arms",
+    "subcategory": "Series",
+    "subcategory_en": "3arm Series",
+    "model": "Series 6",
+    "name_zh": "Series 6 無重力手臂",
+    "description": "Advanced zero-gravity arm with premium construction for specialized heavy lifting applications",
+    "specs": {
+      "type": "zero-gravity arm",
+      "series": "6",
+      "load_capacity": "very heavy",
+      "application": "specialized lifting"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-3arm-s6",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~145/S6/3arm-s6-1.webp",
+    "tags": [
+      "3arm",
+      "Series 6",
+      "zero gravity",
+      "advanced",
+      "premium",
+      "heavy lifting",
+      "無重力手臂"
+    ],
+    "industry_tags": [
+      "aerospace",
+      "heavy industry",
+      "automotive"
+    ],
+    "description_zh": "Series 6 無重力手臂",
+    "specs_zh": {
+      "type": "無重力手臂",
+      "series": "6",
+      "load_capacity": "超重型",
+      "application": "specialized lifting"
+    },
+    "tags_zh": [
+      "3arm",
+      "Series 6",
+      "zero gravity",
+      "advanced",
+      "premium",
+      "heavy lifting",
+      "無重力手臂"
+    ],
+    "industry_tags_zh": [
+      "航太工業",
+      "重工業",
+      "汽車製造"
+    ]
+  },
+  {
+    "id": "3ARM-S7",
+    "brand": "3arm",
+    "category": "無重力手臂",
+    "category_en": "Zero-Gravity Arms",
+    "subcategory": "Series",
+    "subcategory_en": "3arm Series",
+    "model": "Series 7",
+    "name_zh": "Series 7 無重力手臂",
+    "description": "Premium zero-gravity arm system for extreme load requirements and specialized industrial applications",
+    "specs": {
+      "type": "zero-gravity arm",
+      "series": "7",
+      "load_capacity": "extreme",
+      "application": "specialized heavy lifting"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-3arm-s7",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~145/S7/3arm-s7-1.webp",
+    "tags": [
+      "3arm",
+      "Series 7",
+      "zero gravity",
+      "premium",
+      "extreme load",
+      "specialized",
+      "無重力手臂"
+    ],
+    "industry_tags": [
+      "aerospace",
+      "heavy industry",
+      "specialized manufacturing"
+    ],
+    "description_zh": "Series 7 無重力手臂",
+    "specs_zh": {
+      "type": "無重力手臂",
+      "series": "7",
+      "load_capacity": "極限型",
+      "application": "specialized heavy lifting"
+    },
+    "tags_zh": [
+      "3arm",
+      "Series 7",
+      "zero gravity",
+      "premium",
+      "extreme load",
+      "specialized",
+      "無重力手臂"
+    ],
+    "industry_tags_zh": [
+      "航太工業",
+      "重工業",
+      "特殊製造"
+    ]
+  },
+  {
+    "id": "3ARM-M3",
+    "brand": "3arm",
+    "category": "無重力手臂",
+    "category_en": "Zero-Gravity Arms",
+    "subcategory": "機械助力臂",
+    "subcategory_en": "Mechanical Assist Arms",
+    "model": "M3",
+    "name_zh": "M3機械助力臂",
+    "description": "Mechanical assist arm providing weight compensation for ergonomic tool and material handling",
+    "specs": {
+      "type": "mechanical assist arm",
+      "model": "M3",
+      "technology": "mechanical assistance",
+      "application": "ergonomic handling"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-3arm-m3",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~145/M3/3arm-M3-1.webp",
+    "tags": [
+      "3arm",
+      "M3",
+      "mechanical assist",
+      "ergonomic",
+      "weight compensation",
+      "機械助力臂"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "maintenance",
+      "precision assembly"
+    ],
+    "description_zh": "M3機械助力臂",
+    "specs_zh": {
+      "type": "mechanical assist arm",
+      "model": "M3",
+      "technology": "機械輔助",
+      "application": "人體工學搬運"
+    },
+    "tags_zh": [
+      "3arm",
+      "M3",
+      "mechanical assist",
+      "人體工學",
+      "weight compensation",
+      "機械助力臂"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "維修保養",
+      "精密組裝"
+    ]
+  },
+  {
+    "id": "3ARM-M5",
+    "brand": "3arm",
+    "category": "無重力手臂",
+    "category_en": "Zero-Gravity Arms",
+    "subcategory": "機械助力臂",
+    "subcategory_en": "Mechanical Assist Arms",
+    "model": "M5",
+    "name_zh": "M5機械助力臂",
+    "description": "Advanced mechanical assist arm with enhanced load capacity for industrial-grade material handling applications",
+    "specs": {
+      "type": "mechanical assist arm",
+      "model": "M5",
+      "technology": "mechanical assistance",
+      "load_capacity": "enhanced"
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-3arm-m5",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~133/product~145/M5/3arm-M5-1.webp",
+    "tags": [
+      "3arm",
+      "M5",
+      "mechanical assist",
+      "industrial grade",
+      "heavy duty",
+      "機械助力臂"
+    ],
+    "industry_tags": [
+      "heavy industry",
+      "automotive",
+      "maintenance"
+    ],
+    "description_zh": "M5機械助力臂",
+    "specs_zh": {
+      "type": "mechanical assist arm",
+      "model": "M5",
+      "technology": "機械輔助",
+      "load_capacity": "加強型"
+    },
+    "tags_zh": [
+      "3arm",
+      "M5",
+      "mechanical assist",
+      "industrial grade",
+      "heavy duty",
+      "機械助力臂"
+    ],
+    "industry_tags_zh": [
+      "重工業",
+      "汽車製造",
+      "維修保養"
+    ]
+  },
+  {
+    "id": "IR-W8171",
+    "brand": "Ingersoll Rand",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "無線鋰電衝擊扳手",
+    "subcategory_en": "Cordless Impact Wrenches",
+    "model": "W8171",
+    "name_zh": "W8171 無線鋰電衝擊扳手",
+    "description": "Cordless lithium-ion impact wrench for high-torque fastening applications with extended battery life",
+    "specs": {
+      "type": "cordless impact wrench",
+      "power_source": "lithium-ion",
+      "technology": "brushless"
+    },
+    "url": "https://www.toposc.com/product-hightorque-coredlesstool-ir-iqv20-w8171",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~205/W8171-K2.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "W8171",
+      "cordless",
+      "impact wrench",
+      "lithium-ion",
+      "fastening",
+      "無線衝擊扳手"
+    ],
+    "industry_tags": [
+      "automotive",
+      "general manufacturing",
+      "heavy industry",
+      "maintenance"
+    ],
+    "description_zh": "W8171 無線鋰電衝擊扳手",
+    "specs_zh": {
+      "type": "cordless impact wrench",
+      "power_source": "鋰電池",
+      "technology": "無刷馬達"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "W8171",
+      "無線",
+      "衝擊扳手",
+      "lithium-ion",
+      "鎖固",
+      "無線衝擊扳手"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "一般製造業",
+      "重工業",
+      "維修保養"
+    ]
+  },
+  {
+    "id": "IR-W8191",
+    "brand": "Ingersoll Rand",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "無線鋰電衝擊扳手",
+    "subcategory_en": "Cordless Impact Wrenches",
+    "model": "W8191",
+    "name_zh": "W8191 無線鋰電衝擊扳手",
+    "description": "Professional-grade cordless impact wrench with advanced battery management and precision torque control",
+    "specs": {
+      "type": "cordless impact wrench",
+      "power_source": "lithium-ion",
+      "grade": "professional"
+    },
+    "url": "https://www.toposc.com/product-hightorque-coredlesstool-ir-iqv20-w8191",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~205/W8171-K2.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "W8191",
+      "cordless",
+      "professional",
+      "impact wrench",
+      "lithium-ion",
+      "無線衝擊扳手"
+    ],
+    "industry_tags": [
+      "automotive",
+      "aerospace",
+      "heavy industry"
+    ],
+    "description_zh": "W8191 無線鋰電衝擊扳手",
+    "specs_zh": {
+      "type": "cordless impact wrench",
+      "power_source": "鋰電池",
+      "grade": "專業級"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "W8191",
+      "無線",
+      "專業級",
+      "衝擊扳手",
+      "lithium-ion",
+      "無線衝擊扳手"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "航太工業",
+      "重工業"
+    ]
+  },
+  {
+    "id": "IR-D1131",
+    "brand": "Ingersoll Rand",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "無線鋰電衝擊扳手",
+    "subcategory_en": "Cordless Impact Wrenches",
+    "model": "D1131",
+    "name_zh": "D1131 無線鋰電衝擊扳手",
+    "description": "Compact cordless impact wrench ideal for confined space applications with dependable power output",
+    "specs": {
+      "type": "cordless impact wrench",
+      "power_source": "lithium-ion",
+      "design": "compact"
+    },
+    "url": "https://www.toposc.com/product-hightorque-coredlesstool-ir-d1131",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~205/W8171-K2.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "D1131",
+      "cordless",
+      "compact",
+      "impact wrench",
+      "無線衝擊扳手"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "automotive",
+      "electronics"
+    ],
+    "description_zh": "D1131 無線鋰電衝擊扳手",
+    "specs_zh": {
+      "type": "cordless impact wrench",
+      "power_source": "鋰電池",
+      "design": "緊湊型"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "D1131",
+      "無線",
+      "緊湊型",
+      "衝擊扳手",
+      "無線衝擊扳手"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "汽車製造",
+      "電子組裝"
+    ]
+  },
+  {
+    "id": "IR-QE2",
+    "brand": "Ingersoll Rand",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "DC電動緊固系統",
+    "subcategory_en": "DC Electric Fastening Systems",
+    "model": "QE2",
+    "name_zh": "QE2 DC電動緊固系統",
+    "description": "Two-position DC electric fastening system with programmable torque control for precision assembly operations",
+    "specs": {
+      "type": "electric fastening system",
+      "power": "DC electric",
+      "positions": "2"
+    },
+    "url": "https://www.toposc.com/product-hightorque-dc-system-qe2",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~170/IR_DC_QE-2.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "QE2",
+      "DC electric",
+      "fastening",
+      "torque control",
+      "精密裝配"
+    ],
+    "industry_tags": [
+      "electronics",
+      "precision assembly",
+      "automotive",
+      "general manufacturing"
+    ],
+    "description_zh": "Ingersoll Rand QE2 伺服電動螺絲起子，精密扭力控制適用於電子組裝等低扭力精密鎖固。",
+    "specs_zh": {
+      "type": "electric fastening system",
+      "power": "直流電動",
+      "positions": "2"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "QE2",
+      "DC electric",
+      "鎖固",
+      "torque control",
+      "精密裝配"
+    ],
+    "industry_tags_zh": [
+      "電子組裝",
+      "精密組裝",
+      "汽車製造",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "IR-QE4",
+    "brand": "Ingersoll Rand",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "DC電動緊固系統",
+    "subcategory_en": "DC Electric Fastening Systems",
+    "model": "QE4",
+    "name_zh": "QE4 DC電動緊固系統",
+    "description": "Four-position DC electric fastening system with advanced torque monitoring and data logging capabilities",
+    "specs": {
+      "type": "electric fastening system",
+      "power": "DC electric",
+      "positions": "4",
+      "features": "data logging"
+    },
+    "url": "https://www.toposc.com/product-hightorque-dc-system-qe4",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~170/IR_DC_QE-2.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "QE4",
+      "DC electric",
+      "fastening",
+      "torque monitoring",
+      "data logging"
+    ],
+    "industry_tags": [
+      "electronics",
+      "precision assembly",
+      "automotive",
+      "aerospace"
+    ],
+    "description_zh": "Ingersoll Rand QE4 伺服電動螺絲起子，進階型號提供更寬廣的扭力範圍與更多控制模式。",
+    "specs_zh": {
+      "type": "electric fastening system",
+      "power": "直流電動",
+      "positions": "4",
+      "features": "數據記錄"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "QE4",
+      "DC electric",
+      "鎖固",
+      "torque monitoring",
+      "data logging"
+    ],
+    "industry_tags_zh": [
+      "電子組裝",
+      "精密組裝",
+      "汽車製造",
+      "航太工業"
+    ]
+  },
+  {
+    "id": "IR-QE6",
+    "brand": "Ingersoll Rand",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "DC電動緊固系統",
+    "subcategory_en": "DC Electric Fastening Systems",
+    "model": "QE6",
+    "name_zh": "QE6 DC電動緊固系統",
+    "description": "Six-position DC electric fastening system designed for high-volume production assembly lines",
+    "specs": {
+      "type": "electric fastening system",
+      "power": "DC electric",
+      "positions": "6",
+      "application": "production"
+    },
+    "url": "https://www.toposc.com/product-hightorque-dc-system-qe6",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~170/IR_DC_QE-2.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "QE6",
+      "DC electric",
+      "fastening",
+      "high-volume",
+      "production"
+    ],
+    "industry_tags": [
+      "automotive",
+      "electronics",
+      "precision assembly"
+    ],
+    "description_zh": "Ingersoll Rand QE6 伺服電動螺絲起子，高扭力精密工具適合嚴苛的組裝品質要求。",
+    "specs_zh": {
+      "type": "electric fastening system",
+      "power": "直流電動",
+      "positions": "6",
+      "application": "production"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "QE6",
+      "DC electric",
+      "鎖固",
+      "high-volume",
+      "production"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "電子組裝",
+      "精密組裝"
+    ]
+  },
+  {
+    "id": "IR-QE8",
+    "brand": "Ingersoll Rand",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "DC電動緊固系統",
+    "subcategory_en": "DC Electric Fastening Systems",
+    "model": "QE8",
+    "name_zh": "QE8 DC電動緊固系統",
+    "description": "Eight-position DC electric fastening system for complex assembly operations with multi-stage torque sequencing",
+    "specs": {
+      "type": "electric fastening system",
+      "power": "DC electric",
+      "positions": "8",
+      "features": "multi-stage sequencing"
+    },
+    "url": "https://www.toposc.com/product-hightorque-dc-system-qe8",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~170/IR_DC_QE-2.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "QE8",
+      "DC electric",
+      "fastening",
+      "multi-stage",
+      "complex assembly"
+    ],
+    "industry_tags": [
+      "aerospace",
+      "automotive",
+      "precision assembly"
+    ],
+    "description_zh": "QE8 DC電動緊固系統",
+    "specs_zh": {
+      "type": "electric fastening system",
+      "power": "直流電動",
+      "positions": "8",
+      "features": "multi-stage sequencing"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "QE8",
+      "DC electric",
+      "鎖固",
+      "multi-stage",
+      "complex assembly"
+    ],
+    "industry_tags_zh": [
+      "航太工業",
+      "汽車製造",
+      "精密組裝"
+    ]
+  },
+  {
+    "id": "IR-INSIGHTQCX",
+    "brand": "Ingersoll Rand",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "控制器",
+    "subcategory_en": "Controllers",
+    "model": "INSIGHTqcx",
+    "name_zh": "INSIGHTqcx™ 控制器",
+    "description": "Advanced control system for Ingersoll Rand fastening tools with real-time monitoring and quality assurance",
+    "specs": {
+      "type": "control system",
+      "features": "real-time monitoring",
+      "quality_assurance": true
+    },
+    "url": "https://www.toposc.com/product-hightorque-controllers-insightqcx",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~174/insightqcx.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "INSIGHTqcx",
+      "controller",
+      "monitoring",
+      "quality assurance",
+      "控制器"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "automotive",
+      "aerospace",
+      "electronics"
+    ],
+    "description_zh": "INSIGHTqcx™ 控制器",
+    "specs_zh": {
+      "type": "control system",
+      "features": "real-time monitoring",
+      "quality_assurance": "是"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "INSIGHTqcx",
+      "控制器",
+      "monitoring",
+      "品質保證",
+      "控制器"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "汽車製造",
+      "航太工業",
+      "電子組裝"
+    ]
+  },
+  {
+    "id": "IR-QXXD",
+    "brand": "Ingersoll Rand",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "充電式無線伺服電槍",
+    "subcategory_en": "Cordless Servo Tools",
+    "model": "QXXD",
+    "name_zh": "QXXD 充電式無線伺服電槍",
+    "description": "Cordless servo-controlled fastening tool with precision torque and angle control for critical assembly operations",
+    "specs": {
+      "type": "cordless servo tool",
+      "features": [
+        "torque control",
+        "angle control"
+      ],
+      "power": "rechargeable"
+    },
+    "url": "https://www.toposc.com/product-hightorque-qx-series-qxxd",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~192/IR-all.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "QXXD",
+      "cordless",
+      "servo",
+      "precision",
+      "fastening",
+      "無線伺服電槍"
+    ],
+    "industry_tags": [
+      "automotive",
+      "aerospace",
+      "electronics",
+      "precision assembly"
+    ],
+    "description_zh": "QXXD 充電式無線伺服電槍",
+    "specs_zh": {
+      "type": "cordless servo tool",
+      "features": [
+        "torque control",
+        "角度控制"
+      ],
+      "power": "充電式"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "QXXD",
+      "無線",
+      "伺服",
+      "精密",
+      "鎖固",
+      "無線伺服電槍"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "航太工業",
+      "電子組裝",
+      "精密組裝"
+    ]
+  },
+  {
+    "id": "IR-QX-TORQUE-MULT",
+    "brand": "Ingersoll Rand",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "充電式無線伺服電槍",
+    "subcategory_en": "Cordless Servo Tools",
+    "model": "QX Torque Multiplier",
+    "name_zh": "QX扭矩倍增器",
+    "description": "Mechanical torque multiplier attachment for QX series tools enabling higher torque application with reduced effort",
+    "specs": {
+      "type": "torque multiplier",
+      "compatibility": "QX series",
+      "feature": "mechanical multiplication"
+    },
+    "url": "https://www.toposc.com/product-hightorque-qx-torque-multiplier",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~192/IR-all.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "QX",
+      "torque multiplier",
+      "mechanical",
+      "high torque",
+      "扭矩倍增器"
+    ],
+    "industry_tags": [
+      "heavy industry",
+      "automotive",
+      "aerospace"
+    ],
+    "description_zh": "QX扭矩倍增器",
+    "specs_zh": {
+      "type": "扭力倍增器",
+      "compatibility": "QX series",
+      "feature": "mechanical multiplication"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "QX",
+      "torque multiplier",
+      "mechanical",
+      "high torque",
+      "扭矩倍增器"
+    ],
+    "industry_tags_zh": [
+      "重工業",
+      "汽車製造",
+      "航太工業"
+    ]
+  },
+  {
+    "id": "IR-QX-LIMITLESS",
+    "brand": "Ingersoll Rand",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "充電式無線伺服電槍",
+    "subcategory_en": "Cordless Servo Tools",
+    "model": "QX Limitless",
+    "name_zh": "QX Limitless 充電式無線伺服電槍",
+    "description": "Next-generation cordless servo tool with unlimited fastening capability and advanced battery technology",
+    "specs": {
+      "type": "cordless servo tool",
+      "generation": "next-gen",
+      "feature": "unlimited fastening"
+    },
+    "url": "https://www.toposc.com/product-hightorque-qx-limitless",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~192/IR-all.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "QX Limitless",
+      "cordless",
+      "servo",
+      "advanced",
+      "fastening",
+      "無線伺服電槍"
+    ],
+    "industry_tags": [
+      "automotive",
+      "aerospace",
+      "precision assembly",
+      "electronics"
+    ],
+    "description_zh": "QX Limitless 充電式無線伺服電槍",
+    "specs_zh": {
+      "type": "cordless servo tool",
+      "generation": "新世代",
+      "feature": "unlimited fastening"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "QX Limitless",
+      "無線",
+      "伺服",
+      "advanced",
+      "鎖固",
+      "無線伺服電槍"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "航太工業",
+      "精密組裝",
+      "電子組裝"
+    ]
+  },
+  {
+    "id": "IR-RTS-CONNECT",
+    "brand": "Ingersoll Rand",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "高扭力無刷電動工具",
+    "subcategory_en": "High Torque Brushless Tools",
+    "model": "RTS Connect",
+    "name_zh": "RTS Connect 高扭力無刷電動工具",
+    "description": "Connected high-torque brushless tool system with integrated IoT capabilities for smart manufacturing",
+    "specs": {
+      "type": "brushless tool",
+      "features": [
+        "IoT",
+        "high-torque"
+      ],
+      "connectivity": "connected"
+    },
+    "url": "https://www.toposc.com/product-hightorque-rts-connect",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~192/RTS-Connect/RTS-Spin-Green-10.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "RTS Connect",
+      "brushless",
+      "high-torque",
+      "IoT",
+      "smart manufacturing",
+      "無刷電動工具"
+    ],
+    "industry_tags": [
+      "automotive",
+      "aerospace",
+      "precision assembly",
+      "general manufacturing"
+    ],
+    "description_zh": "RTS Connect 高扭力無刷電動工具",
+    "specs_zh": {
+      "type": "無刷工具",
+      "features": [
+        "物聯網",
+        "high-torque"
+      ],
+      "connectivity": "連線型"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "RTS Connect",
+      "無刷",
+      "高扭力",
+      "物聯網",
+      "smart manufacturing",
+      "無刷電動工具"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "航太工業",
+      "精密組裝",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "STANLEY-B12LA",
+    "brand": "STANLEY",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "B系列",
+    "subcategory_en": "B Series Nutsetters",
+    "model": "B12LA",
+    "name_zh": "B12LA 快速棘輪轉接頭",
+    "description": "STANLEY B series quick-change nutrunner designed for automated assembly applications with precision torque control",
+    "specs": {
+      "type": "quick-change nutrunner",
+      "series": "B",
+      "model": "B12LA"
+    },
+    "url": "https://www.toposc.com/product-hightorque-stanley-b12la",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~159/Stanley-B-all.webp",
+    "tags": [
+      "STANLEY",
+      "B12LA",
+      "nutrunner",
+      "quick-change",
+      "assembly",
+      "棘輪轉接頭"
+    ],
+    "industry_tags": [
+      "automotive",
+      "electronics",
+      "precision assembly",
+      "general manufacturing"
+    ],
+    "description_zh": "B12LA 快速棘輪轉接頭",
+    "specs_zh": {
+      "type": "quick-change nutrunner",
+      "series": "B",
+      "model": "B12LA"
+    },
+    "tags_zh": [
+      "STANLEY",
+      "B12LA",
+      "nutrunner",
+      "quick-change",
+      "組裝",
+      "棘輪轉接頭"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "電子組裝",
+      "精密組裝",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "STANLEY-B12LB",
+    "brand": "STANLEY",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "B系列",
+    "subcategory_en": "B Series Nutsetters",
+    "model": "B12LB",
+    "name_zh": "B12LB 快速棘輪轉接頭",
+    "description": "STANLEY B12LB nutrunner variant with enhanced durability for continuous production environments",
+    "specs": {
+      "type": "quick-change nutrunner",
+      "series": "B",
+      "model": "B12LB"
+    },
+    "url": "https://www.toposc.com/product-hightorque-stanley-b12lb",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~159/Stanley-B-all.webp",
+    "tags": [
+      "STANLEY",
+      "B12LB",
+      "nutrunner",
+      "quick-change",
+      "durable",
+      "棘輪轉接頭"
+    ],
+    "industry_tags": [
+      "automotive",
+      "precision assembly",
+      "general manufacturing"
+    ],
+    "description_zh": "B12LB 快速棘輪轉接頭",
+    "specs_zh": {
+      "type": "quick-change nutrunner",
+      "series": "B",
+      "model": "B12LB"
+    },
+    "tags_zh": [
+      "STANLEY",
+      "B12LB",
+      "nutrunner",
+      "quick-change",
+      "durable",
+      "棘輪轉接頭"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "精密組裝",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "STANLEY-B12P",
+    "brand": "STANLEY",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "B系列",
+    "subcategory_en": "B Series Nutsetters",
+    "model": "B12P",
+    "name_zh": "B12P 快速棘輪轉接頭",
+    "description": "STANLEY B12P precision nutrunner with mechanical limit stop for consistent torque application",
+    "specs": {
+      "type": "quick-change nutrunner",
+      "series": "B",
+      "model": "B12P",
+      "feature": "mechanical limit stop"
+    },
+    "url": "https://www.toposc.com/product-hightorque-stanley-b12p",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~159/Stanley-B-all.webp",
+    "tags": [
+      "STANLEY",
+      "B12P",
+      "nutrunner",
+      "precision",
+      "torque control",
+      "棘輪轉接頭"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "automotive",
+      "electronics"
+    ],
+    "description_zh": "B12P 快速棘輪轉接頭",
+    "specs_zh": {
+      "type": "quick-change nutrunner",
+      "series": "B",
+      "model": "B12P",
+      "feature": "mechanical limit stop"
+    },
+    "tags_zh": [
+      "STANLEY",
+      "B12P",
+      "nutrunner",
+      "精密",
+      "torque control",
+      "棘輪轉接頭"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "汽車製造",
+      "電子組裝"
+    ]
+  },
+  {
+    "id": "STANLEY-B23LA",
+    "brand": "STANLEY",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "B系列",
+    "subcategory_en": "B Series Nutsetters",
+    "model": "B23LA",
+    "name_zh": "B23LA 快速棘輪轉接頭",
+    "description": "STANLEY B23LA mid-range nutrunner for general assembly operations with reliable torque delivery",
+    "specs": {
+      "type": "quick-change nutrunner",
+      "series": "B",
+      "model": "B23LA"
+    },
+    "url": "https://www.toposc.com/product-hightorque-stanley-b23la",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~159/Stanley-B-all.webp",
+    "tags": [
+      "STANLEY",
+      "B23LA",
+      "nutrunner",
+      "mid-range",
+      "reliable",
+      "棘輪轉接頭"
+    ],
+    "industry_tags": [
+      "automotive",
+      "general manufacturing",
+      "assembly"
+    ],
+    "description_zh": "B23LA 快速棘輪轉接頭",
+    "specs_zh": {
+      "type": "quick-change nutrunner",
+      "series": "B",
+      "model": "B23LA"
+    },
+    "tags_zh": [
+      "STANLEY",
+      "B23LA",
+      "nutrunner",
+      "mid-range",
+      "reliable",
+      "棘輪轉接頭"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "一般製造業",
+      "組裝產業"
+    ]
+  },
+  {
+    "id": "STANLEY-B23LB",
+    "brand": "STANLEY",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "B系列",
+    "subcategory_en": "B Series Nutsetters",
+    "model": "B23LB/B33LB",
+    "name_zh": "B23LB/B33LB 快速棘輪轉接頭",
+    "description": "STANLEY B23LB and B33LB dual-model nutrunner offering versatility for various fastening applications",
+    "specs": {
+      "type": "quick-change nutrunner",
+      "series": "B",
+      "models": [
+        "B23LB",
+        "B33LB"
+      ]
+    },
+    "url": "https://www.toposc.com/product-hightorque-stanley-b23lb",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~159/Stanley-B-all.webp",
+    "tags": [
+      "STANLEY",
+      "B23LB",
+      "B33LB",
+      "nutrunner",
+      "versatile",
+      "dual-model",
+      "棘輪轉接頭"
+    ],
+    "industry_tags": [
+      "automotive",
+      "general manufacturing",
+      "assembly"
+    ],
+    "description_zh": "B23LB/B33LB 快速棘輪轉接頭",
+    "specs_zh": {
+      "type": "quick-change nutrunner",
+      "series": "B",
+      "models": [
+        "B23LB",
+        "B33LB"
+      ]
+    },
+    "tags_zh": [
+      "STANLEY",
+      "B23LB",
+      "B33LB",
+      "nutrunner",
+      "versatile",
+      "dual-model",
+      "棘輪轉接頭"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "一般製造業",
+      "組裝產業"
+    ]
+  },
+  {
+    "id": "STANLEY-B33LA",
+    "brand": "STANLEY",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "B系列",
+    "subcategory_en": "B Series Nutsetters",
+    "model": "B33LA",
+    "name_zh": "B33LA 快速棘輪轉接頭",
+    "description": "STANLEY B33LA heavy-duty nutrunner designed for demanding assembly operations with extended service life",
+    "specs": {
+      "type": "quick-change nutrunner",
+      "series": "B",
+      "model": "B33LA",
+      "grade": "heavy-duty"
+    },
+    "url": "https://www.toposc.com/product-hightorque-stanley-b33la",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~159/Stanley-B-all.webp",
+    "tags": [
+      "STANLEY",
+      "B33LA",
+      "nutrunner",
+      "heavy-duty",
+      "durable",
+      "棘輪轉接頭"
+    ],
+    "industry_tags": [
+      "heavy industry",
+      "automotive",
+      "assembly"
+    ],
+    "description_zh": "B33LA 快速棘輪轉接頭",
+    "specs_zh": {
+      "type": "quick-change nutrunner",
+      "series": "B",
+      "model": "B33LA",
+      "grade": "重型工業級"
+    },
+    "tags_zh": [
+      "STANLEY",
+      "B33LA",
+      "nutrunner",
+      "重型工業",
+      "durable",
+      "棘輪轉接頭"
+    ],
+    "industry_tags_zh": [
+      "重工業",
+      "汽車製造",
+      "組裝產業"
+    ]
+  },
+  {
+    "id": "STANLEY-B44L",
+    "brand": "STANLEY",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "B系列",
+    "subcategory_en": "B Series Nutsetters",
+    "model": "B44L",
+    "name_zh": "B44L 快速棘輪轉接頭",
+    "description": "STANLEY B44L premium nutrunner for high-torque applications with advanced precision control",
+    "specs": {
+      "type": "quick-change nutrunner",
+      "series": "B",
+      "model": "B44L",
+      "grade": "premium"
+    },
+    "url": "https://www.toposc.com/product-hightorque-stanley-b44l",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~159/Stanley-B-all.webp",
+    "tags": [
+      "STANLEY",
+      "B44L",
+      "nutrunner",
+      "premium",
+      "high-torque",
+      "precision",
+      "棘輪轉接頭"
+    ],
+    "industry_tags": [
+      "aerospace",
+      "automotive",
+      "precision assembly",
+      "heavy industry"
+    ],
+    "description_zh": "B44L 快速棘輪轉接頭",
+    "specs_zh": {
+      "type": "quick-change nutrunner",
+      "series": "B",
+      "model": "B44L",
+      "grade": "高階"
+    },
+    "tags_zh": [
+      "STANLEY",
+      "B44L",
+      "nutrunner",
+      "premium",
+      "高扭力",
+      "精密",
+      "棘輪轉接頭"
+    ],
+    "industry_tags_zh": [
+      "航太工業",
+      "汽車製造",
+      "精密組裝",
+      "重工業"
+    ]
+  },
+  {
+    "id": "STANLEY-QBE",
+    "brand": "STANLEY",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "控制系統",
+    "subcategory_en": "Control Systems",
+    "model": "QBE",
+    "name_zh": "QBE 控制系統",
+    "description": "QBE control system for STANLEY fastening tools with integrated data management and quality tracking",
+    "specs": {
+      "type": "control system",
+      "brand": "STANLEY",
+      "features": [
+        "data management",
+        "quality tracking"
+      ]
+    },
+    "url": "https://www.toposc.com/product-hightorque-stanley-qbe",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~176/stanley-qbe.webp",
+    "tags": [
+      "STANLEY",
+      "QBE",
+      "control system",
+      "data management",
+      "quality tracking"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "automotive",
+      "electronics"
+    ],
+    "description_zh": "QBE 控制系統",
+    "specs_zh": {
+      "type": "control system",
+      "brand": "STANLEY",
+      "features": [
+        "數據管理",
+        "quality tracking"
+      ]
+    },
+    "tags_zh": [
+      "STANLEY",
+      "QBE",
+      "control system",
+      "data management",
+      "quality tracking"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "汽車製造",
+      "電子組裝"
+    ]
+  },
+  {
+    "id": "STANLEY-EB-CROWFOOT",
+    "brand": "STANLEY",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "EB系列",
+    "subcategory_en": "EB Series Tools",
+    "model": "EB Crowfoot",
+    "name_zh": "EB系列 爪型工具",
+    "description": "STANLEY EB series crowfoot-style nutrunner for confined space and angled fastening applications",
+    "specs": {
+      "type": "nutrunner",
+      "series": "EB",
+      "style": "crowfoot",
+      "application": "confined space"
+    },
+    "url": "https://www.toposc.com/product-hightorque-stanley-eb-crowfoot",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~177/stanley-eb-crowfoot.webp",
+    "tags": [
+      "STANLEY",
+      "EB",
+      "crowfoot",
+      "confined space",
+      "angled fastening",
+      "爪型"
+    ],
+    "industry_tags": [
+      "automotive",
+      "aerospace",
+      "general manufacturing"
+    ],
+    "description_zh": "EB系列 爪型工具",
+    "specs_zh": {
+      "type": "nutrunner",
+      "series": "EB",
+      "style": "鴉腳型",
+      "application": "狹窄空間"
+    },
+    "tags_zh": [
+      "STANLEY",
+      "EB",
+      "crowfoot",
+      "confined space",
+      "angled fastening",
+      "爪型"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "航太工業",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "STANLEY-EB-STRAIGHT",
+    "brand": "STANLEY",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "EB系列",
+    "subcategory_en": "EB Series Tools",
+    "model": "EB Straight",
+    "name_zh": "EB系列 直型工具",
+    "description": "STANLEY EB series straight-style nutrunner for standard fastening operations with reliable performance",
+    "specs": {
+      "type": "nutrunner",
+      "series": "EB",
+      "style": "straight",
+      "application": "standard fastening"
+    },
+    "url": "https://www.toposc.com/product-hightorque-stanley-eb-straight",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~177/stanley-eb-straight.webp",
+    "tags": [
+      "STANLEY",
+      "EB",
+      "straight",
+      "standard fastening",
+      "reliable",
+      "直型"
+    ],
+    "industry_tags": [
+      "automotive",
+      "general manufacturing",
+      "assembly"
+    ],
+    "description_zh": "EB系列 直型工具",
+    "specs_zh": {
+      "type": "nutrunner",
+      "series": "EB",
+      "style": "直型",
+      "application": "standard fastening"
+    },
+    "tags_zh": [
+      "STANLEY",
+      "EB",
+      "straight",
+      "standard fastening",
+      "reliable",
+      "直型"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "一般製造業",
+      "組裝產業"
+    ]
+  },
+  {
+    "id": "STANLEY-EB-PISTOL",
+    "brand": "STANLEY",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "EB系列",
+    "subcategory_en": "EB Series Tools",
+    "model": "EB Pistol",
+    "name_zh": "EB系列 槍型工具",
+    "description": "STANLEY EB series pistol-grip nutrunner for ergonomic fastening with comfortable hand control",
+    "specs": {
+      "type": "nutrunner",
+      "series": "EB",
+      "style": "pistol-grip",
+      "feature": "ergonomic"
+    },
+    "url": "https://www.toposc.com/product-hightorque-stanley-eb-pistol",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~177/stanley-eb-pistol.webp",
+    "tags": [
+      "STANLEY",
+      "EB",
+      "pistol-grip",
+      "ergonomic",
+      "fastening",
+      "槍型"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "assembly",
+      "automotive"
+    ],
+    "description_zh": "EB系列 槍型工具",
+    "specs_zh": {
+      "type": "nutrunner",
+      "series": "EB",
+      "style": "槍型",
+      "feature": "ergonomic"
+    },
+    "tags_zh": [
+      "STANLEY",
+      "EB",
+      "pistol-grip",
+      "人體工學",
+      "鎖固",
+      "槍型"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "組裝產業",
+      "汽車製造"
+    ]
+  },
+  {
+    "id": "STANLEY-EB-ANGLE",
+    "brand": "STANLEY",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "EB系列",
+    "subcategory_en": "EB Series Tools",
+    "model": "EB Angle",
+    "name_zh": "EB系列 彎角工具",
+    "description": "STANLEY EB series angle-head nutrunner for difficult-to-access fastening locations with precision control",
+    "specs": {
+      "type": "nutrunner",
+      "series": "EB",
+      "style": "angle-head",
+      "application": "difficult access"
+    },
+    "url": "https://www.toposc.com/product-hightorque-stanley-eb-angle",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~177/stanley-eb-angle.webp",
+    "tags": [
+      "STANLEY",
+      "EB",
+      "angle-head",
+      "difficult access",
+      "precision",
+      "彎角"
+    ],
+    "industry_tags": [
+      "automotive",
+      "aerospace",
+      "general manufacturing"
+    ],
+    "description_zh": "EB系列 彎角工具",
+    "specs_zh": {
+      "type": "nutrunner",
+      "series": "EB",
+      "style": "角型",
+      "application": "不易進入區域"
+    },
+    "tags_zh": [
+      "STANLEY",
+      "EB",
+      "angle-head",
+      "difficult access",
+      "精密",
+      "彎角"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "航太工業",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "STANLEY-SOCKET-SELECTOR",
+    "brand": "STANLEY",
+    "category": "大扭力精密裝配",
+    "category_en": "High Torque Precision Assembly",
+    "subcategory": "工具附件",
+    "subcategory_en": "Tool Accessories",
+    "model": "Socket Selector",
+    "name_zh": "STANLEY 套筒選擇器",
+    "description": "Automatic socket selector for STANLEY nutrunners enabling quick tool changeover without manual intervention",
+    "specs": {
+      "type": "socket selector",
+      "feature": "automatic",
+      "brand": "STANLEY"
+    },
+    "url": "https://www.toposc.com/product-hightorque-stanley-socket-selector",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~136/product~178/socket-selector.webp",
+    "tags": [
+      "STANLEY",
+      "socket selector",
+      "automatic",
+      "tool changeover",
+      "套筒選擇器"
+    ],
+    "industry_tags": [
+      "automotive",
+      "precision assembly",
+      "electronics",
+      "general manufacturing"
+    ],
+    "description_zh": "STANLEY 套筒選擇器",
+    "specs_zh": {
+      "type": "socket selector",
+      "feature": "自動",
+      "brand": "STANLEY"
+    },
+    "tags_zh": [
+      "STANLEY",
+      "socket selector",
+      "automatic",
+      "tool changeover",
+      "套筒選擇器"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "精密組裝",
+      "電子組裝",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "HANTAS-MD-MINI-CTL",
+    "brand": "HANTAS",
+    "category": "小扭力精密裝配",
+    "category_en": "Low Torque Precision Assembly",
+    "subcategory": "HANTAS系列",
+    "subcategory_en": "HANTAS Series",
+    "model": "MD MINI Controller",
+    "name_zh": "MD MINI控制器+起子",
+    "description": "Compact HANTAS MD MINI controller with integrated screwdriver for precise low-torque fastening applications",
+    "specs": {
+      "type": "low-torque screwdriver",
+      "controller": "MD MINI",
+      "torque_range": "low"
+    },
+    "url": "https://www.toposc.com/product-hantas-md-mini",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~137/product~168/Hantas-automation.webp",
+    "tags": [
+      "HANTAS",
+      "MD MINI",
+      "controller",
+      "screwdriver",
+      "low-torque",
+      "精密裝配"
+    ],
+    "industry_tags": [
+      "electronics",
+      "precision assembly",
+      "general manufacturing"
+    ],
+    "description_zh": "MD MINI控制器+起子",
+    "specs_zh": {
+      "type": "low-torque screwdriver",
+      "controller": "MD MINI",
+      "torque_range": "低速"
+    },
+    "tags_zh": [
+      "HANTAS",
+      "MD MINI",
+      "控制器",
+      "螺絲起子",
+      "低扭力",
+      "精密裝配"
+    ],
+    "industry_tags_zh": [
+      "電子組裝",
+      "精密組裝",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "HANTAS-MD-CTL",
+    "brand": "HANTAS",
+    "category": "小扭力精密裝配",
+    "category_en": "Low Torque Precision Assembly",
+    "subcategory": "HANTAS系列",
+    "subcategory_en": "HANTAS Series",
+    "model": "MD Controller",
+    "name_zh": "MD控制器+起子",
+    "description": "HANTAS MD controller series with integrated screwdriver for flexible low-torque fastening operations",
+    "specs": {
+      "type": "low-torque screwdriver",
+      "controller": "MD",
+      "features": [
+        "flexible",
+        "integrated"
+      ]
+    },
+    "url": "https://www.toposc.com/product-hantas-md",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~137/product~168/Hantas-automation.webp",
+    "tags": [
+      "HANTAS",
+      "MD",
+      "controller",
+      "screwdriver",
+      "flexible",
+      "low-torque"
+    ],
+    "industry_tags": [
+      "electronics",
+      "precision assembly",
+      "automotive"
+    ],
+    "description_zh": "MD控制器+起子",
+    "specs_zh": {
+      "type": "low-torque screwdriver",
+      "controller": "MD",
+      "features": [
+        "flexible",
+        "integrated"
+      ]
+    },
+    "tags_zh": [
+      "HANTAS",
+      "MD",
+      "控制器",
+      "螺絲起子",
+      "flexible",
+      "低扭力"
+    ],
+    "industry_tags_zh": [
+      "電子組裝",
+      "精密組裝",
+      "汽車製造"
+    ]
+  },
+  {
+    "id": "HANTAS-MDT-CTL",
+    "brand": "HANTAS",
+    "category": "小扭力精密裝配",
+    "category_en": "Low Torque Precision Assembly",
+    "subcategory": "HANTAS系列",
+    "subcategory_en": "HANTAS Series",
+    "model": "MDT Controller",
+    "name_zh": "MDT控制器+起子",
+    "description": "HANTAS MDT controller with torque feedback and digital display for precise fastening control",
+    "specs": {
+      "type": "low-torque screwdriver",
+      "controller": "MDT",
+      "features": [
+        "torque feedback",
+        "digital display"
+      ]
+    },
+    "url": "https://www.toposc.com/product-hantas-mdt",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~137/product~168/Hantas-automation.webp",
+    "tags": [
+      "HANTAS",
+      "MDT",
+      "controller",
+      "screwdriver",
+      "torque feedback",
+      "digital"
+    ],
+    "industry_tags": [
+      "electronics",
+      "precision assembly",
+      "automotive",
+      "aerospace"
+    ],
+    "description_zh": "MDT控制器+起子",
+    "specs_zh": {
+      "type": "low-torque screwdriver",
+      "controller": "MDT",
+      "features": [
+        "torque feedback",
+        "digital display"
+      ]
+    },
+    "tags_zh": [
+      "HANTAS",
+      "MDT",
+      "控制器",
+      "螺絲起子",
+      "torque feedback",
+      "數位"
+    ],
+    "industry_tags_zh": [
+      "電子組裝",
+      "精密組裝",
+      "汽車製造",
+      "航太工業"
+    ]
+  },
+  {
+    "id": "HANTAS-AD-CTL",
+    "brand": "HANTAS",
+    "category": "小扭力精密裝配",
+    "category_en": "Low Torque Precision Assembly",
+    "subcategory": "HANTAS系列",
+    "subcategory_en": "HANTAS Series",
+    "model": "AD Controller",
+    "name_zh": "AD控制器+起子",
+    "description": "HANTAS AD controller with advanced torque algorithms for ultra-precise fastening in sensitive applications",
+    "specs": {
+      "type": "low-torque screwdriver",
+      "controller": "AD",
+      "feature": "advanced algorithms"
+    },
+    "url": "https://www.toposc.com/product-hantas-ad",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~137/product~168/Hantas-automation.webp",
+    "tags": [
+      "HANTAS",
+      "AD",
+      "controller",
+      "screwdriver",
+      "advanced",
+      "ultra-precise"
+    ],
+    "industry_tags": [
+      "electronics",
+      "aerospace",
+      "precision assembly"
+    ],
+    "description_zh": "AD控制器+起子",
+    "specs_zh": {
+      "type": "low-torque screwdriver",
+      "controller": "AD",
+      "feature": "進階演算法"
+    },
+    "tags_zh": [
+      "HANTAS",
+      "AD",
+      "控制器",
+      "螺絲起子",
+      "advanced",
+      "ultra-precise"
+    ],
+    "industry_tags_zh": [
+      "電子組裝",
+      "航太工業",
+      "精密組裝"
+    ]
+  },
+  {
+    "id": "HANTAS-BM-WIRELESS",
+    "brand": "HANTAS",
+    "category": "小扭力精密裝配",
+    "category_en": "Low Torque Precision Assembly",
+    "subcategory": "BM系列",
+    "subcategory_en": "BM Series Wireless Tools",
+    "model": "BM Series",
+    "name_zh": "BM系列 無線DC伺服工具",
+    "description": "HANTAS BM series wireless DC servo tool for cordless low-torque fastening with real-time data feedback",
+    "specs": {
+      "type": "cordless servo screwdriver",
+      "series": "BM",
+      "technology": "wireless DC servo"
+    },
+    "url": "https://www.toposc.com/product-hantas-bm",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~137/product~169/Hantas-BM.webp",
+    "tags": [
+      "HANTAS",
+      "BM",
+      "wireless",
+      "cordless",
+      "servo",
+      "DC electric",
+      "無線伺服工具"
+    ],
+    "industry_tags": [
+      "electronics",
+      "precision assembly",
+      "general manufacturing"
+    ],
+    "description_zh": "BM系列 無線DC伺服工具",
+    "specs_zh": {
+      "type": "cordless servo screwdriver",
+      "series": "BM",
+      "technology": "wireless DC servo"
+    },
+    "tags_zh": [
+      "HANTAS",
+      "BM",
+      "無線",
+      "無線",
+      "伺服",
+      "DC electric",
+      "無線伺服工具"
+    ],
+    "industry_tags_zh": [
+      "電子組裝",
+      "精密組裝",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "HANTAS-BMT",
+    "brand": "HANTAS",
+    "category": "小扭力精密裝配",
+    "category_en": "Low Torque Precision Assembly",
+    "subcategory": "BMT系列",
+    "subcategory_en": "BMT Series Tools",
+    "model": "BMT Series",
+    "name_zh": "BMT系列 無線DC伺服工具",
+    "description": "HANTAS BMT series enhanced wireless DC servo tool with improved torque stability and durability",
+    "specs": {
+      "type": "cordless servo screwdriver",
+      "series": "BMT",
+      "feature": "enhanced stability"
+    },
+    "url": "https://www.toposc.com/product-hantas-bmt",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~137/product~169/Hantas-BMT.webp",
+    "tags": [
+      "HANTAS",
+      "BMT",
+      "wireless",
+      "cordless",
+      "servo",
+      "enhanced",
+      "無線伺服工具"
+    ],
+    "industry_tags": [
+      "electronics",
+      "precision assembly",
+      "automotive"
+    ],
+    "description_zh": "HANTAS BMT 系列低扭力精密電動螺絲起子，搭載扭力感測技術，確保鎖固品質一致性。",
+    "specs_zh": {
+      "type": "cordless servo screwdriver",
+      "series": "BMT",
+      "feature": "enhanced stability"
+    },
+    "tags_zh": [
+      "HANTAS",
+      "BMT",
+      "無線",
+      "無線",
+      "伺服",
+      "enhanced",
+      "無線伺服工具"
+    ],
+    "industry_tags_zh": [
+      "電子組裝",
+      "精密組裝",
+      "汽車製造"
+    ]
+  },
+  {
+    "id": "HANTAS-BMT40",
+    "brand": "HANTAS",
+    "category": "小扭力精密裝配",
+    "category_en": "Low Torque Precision Assembly",
+    "subcategory": "BMT系列",
+    "subcategory_en": "BMT Series Tools",
+    "model": "BMT40 Series",
+    "name_zh": "BMT40系列 無線DC伺服工具",
+    "description": "HANTAS BMT40 series high-performance wireless DC servo tool for demanding precision assembly environments",
+    "specs": {
+      "type": "cordless servo screwdriver",
+      "series": "BMT40",
+      "performance": "high"
+    },
+    "url": "https://www.toposc.com/product-hantas-bmt40",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~137/product~169/Hantas-BMT40.webp",
+    "tags": [
+      "HANTAS",
+      "BMT40",
+      "wireless",
+      "cordless",
+      "servo",
+      "high-performance",
+      "無線伺服工具"
+    ],
+    "industry_tags": [
+      "aerospace",
+      "electronics",
+      "precision assembly"
+    ],
+    "description_zh": "HANTAS BMT40 系列電動螺絲起子，中扭力範圍適合多種產業組裝需求。",
+    "specs_zh": {
+      "type": "cordless servo screwdriver",
+      "series": "BMT40",
+      "performance": "高速"
+    },
+    "tags_zh": [
+      "HANTAS",
+      "BMT40",
+      "無線",
+      "無線",
+      "伺服",
+      "high-performance",
+      "無線伺服工具"
+    ],
+    "industry_tags_zh": [
+      "航太工業",
+      "電子組裝",
+      "精密組裝"
+    ]
+  },
+  {
+    "id": "HANTAS-PARAMONPROX",
+    "brand": "HANTAS",
+    "category": "小扭力精密裝配",
+    "category_en": "Low Torque Precision Assembly",
+    "subcategory": "ParaMon控制器",
+    "subcategory_en": "ParaMon Controllers",
+    "model": "ParaMon PRO-X",
+    "name_zh": "ParaMon PRO-X控制器",
+    "description": "Advanced ParaMon PRO-X control system for HANTAS tools with comprehensive data analytics and reporting",
+    "specs": {
+      "type": "control system",
+      "model": "PRO-X",
+      "features": [
+        "data analytics",
+        "reporting"
+      ]
+    },
+    "url": "https://www.toposc.com/product-hantas-paramonprox",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~137/product~167/ParaMon-PRO-X.webp",
+    "tags": [
+      "HANTAS",
+      "ParaMon",
+      "PRO-X",
+      "controller",
+      "data analytics",
+      "reporting"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "electronics",
+      "automotive"
+    ],
+    "description_zh": "ParaMon PRO-X控制器",
+    "specs_zh": {
+      "type": "control system",
+      "model": "PRO-X",
+      "features": [
+        "數據分析",
+        "reporting"
+      ]
+    },
+    "tags_zh": [
+      "HANTAS",
+      "ParaMon",
+      "PRO-X",
+      "控制器",
+      "data analytics",
+      "reporting"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "電子組裝",
+      "汽車製造"
+    ]
+  },
+  {
+    "id": "HANTAS-ARM-ASSIST",
+    "brand": "HANTAS",
+    "category": "小扭力精密裝配",
+    "category_en": "Low Torque Precision Assembly",
+    "subcategory": "配件",
+    "subcategory_en": "Accessories",
+    "model": "Arm Assist",
+    "name_zh": "HANTAS 起子輔助手臂",
+    "description": "HANTAS screwdriver support arm for ergonomic positioning and fatigue reduction during extended fastening operations",
+    "specs": {
+      "type": "support arm",
+      "feature": "ergonomic positioning",
+      "brand": "HANTAS"
+    },
+    "url": "https://www.toposc.com/product-hantas-arm-assist",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~137/product~171/Hantas-arm-assist.webp",
+    "tags": [
+      "HANTAS",
+      "arm assist",
+      "support",
+      "ergonomic",
+      "positioning",
+      "起子輔助手臂"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "general manufacturing",
+      "maintenance"
+    ],
+    "description_zh": "HANTAS 起子輔助手臂",
+    "specs_zh": {
+      "type": "support arm",
+      "feature": "ergonomic positioning",
+      "brand": "HANTAS"
+    },
+    "tags_zh": [
+      "HANTAS",
+      "arm assist",
+      "support",
+      "人體工學",
+      "positioning",
+      "起子輔助手臂"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "一般製造業",
+      "維修保養"
+    ]
+  },
+  {
+    "id": "CRANE-DATATORK",
+    "brand": "Crane/BMS",
+    "category": "扭矩量測校驗工具",
+    "category_en": "Torque Measurement & Calibration",
+    "subcategory": "Crane系列",
+    "subcategory_en": "Crane Products",
+    "model": "DataTork",
+    "name_zh": "DataTork 扭矩數據收集器",
+    "description": "Crane DataTork data collector for comprehensive torque monitoring and documentation with wireless transmission",
+    "specs": {
+      "type": "data collector",
+      "feature": "wireless transmission",
+      "brand": "Crane"
+    },
+    "url": "https://www.toposc.com/product-torque-crane-datatork",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~138/product~162/Crane-DataTork.webp",
+    "tags": [
+      "Crane",
+      "BMS",
+      "DataTork",
+      "data collector",
+      "torque monitoring",
+      "wireless",
+      "扭矩數據收集器"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "automotive",
+      "aerospace",
+      "electronics"
+    ],
+    "description_zh": "DataTork 扭矩數據收集器",
+    "specs_zh": {
+      "type": "data collector",
+      "feature": "wireless transmission",
+      "brand": "Crane"
+    },
+    "tags_zh": [
+      "Crane",
+      "BMS",
+      "DataTork",
+      "data collector",
+      "torque monitoring",
+      "無線",
+      "扭矩數據收集器"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "汽車製造",
+      "航太工業",
+      "電子組裝"
+    ]
+  },
+  {
+    "id": "CRANE-LINESIDE-CTL",
+    "brand": "Crane/BMS",
+    "category": "扭矩量測校驗工具",
+    "category_en": "Torque Measurement & Calibration",
+    "subcategory": "Crane系列",
+    "subcategory_en": "Crane Products",
+    "model": "Lineside Controller",
+    "name_zh": "Crane 線邊工具控制器",
+    "description": "Crane lineside controller for real-time tool management and quality assurance at the assembly line",
+    "specs": {
+      "type": "controller",
+      "location": "lineside",
+      "feature": "real-time management"
+    },
+    "url": "https://www.toposc.com/product-torque-crane-lineside",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~138/product~162/Crane-Lineside.webp",
+    "tags": [
+      "Crane",
+      "BMS",
+      "lineside",
+      "controller",
+      "tool management",
+      "assembly line",
+      "線邊工具控制器"
+    ],
+    "industry_tags": [
+      "automotive",
+      "precision assembly",
+      "general manufacturing"
+    ],
+    "description_zh": "Crane 線邊工具控制器",
+    "specs_zh": {
+      "type": "控制器",
+      "location": "產線旁",
+      "feature": "real-time management"
+    },
+    "tags_zh": [
+      "Crane",
+      "BMS",
+      "lineside",
+      "控制器",
+      "tool management",
+      "assembly line",
+      "線邊工具控制器"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "精密組裝",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "CRANE-ADAPTER-KIT",
+    "brand": "Crane/BMS",
+    "category": "扭矩量測校驗工具",
+    "category_en": "Torque Measurement & Calibration",
+    "subcategory": "Crane系列",
+    "subcategory_en": "Crane Products",
+    "model": "Joint Adapter Kit",
+    "name_zh": "Crane 關節套件",
+    "description": "Crane joint adapter kit for flexible sensor integration across various fastening tool types",
+    "specs": {
+      "type": "adapter kit",
+      "feature": "flexible integration",
+      "brand": "Crane"
+    },
+    "url": "https://www.toposc.com/product-torque-crane-adapter",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~138/product~162/Crane-Adapter.webp",
+    "tags": [
+      "Crane",
+      "BMS",
+      "adapter kit",
+      "joint adapter",
+      "integration",
+      "flexible",
+      "關節套件"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "automotive",
+      "aerospace"
+    ],
+    "description_zh": "Crane 關節套件",
+    "specs_zh": {
+      "type": "轉接套件",
+      "feature": "flexible integration",
+      "brand": "Crane"
+    },
+    "tags_zh": [
+      "Crane",
+      "BMS",
+      "adapter kit",
+      "joint adapter",
+      "integration",
+      "flexible",
+      "關節套件"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "汽車製造",
+      "航太工業"
+    ]
+  },
+  {
+    "id": "CRANE-TORQUE-SENSOR",
+    "brand": "Crane/BMS",
+    "category": "扭矩量測校驗工具",
+    "category_en": "Torque Measurement & Calibration",
+    "subcategory": "Crane系列",
+    "subcategory_en": "Crane Products",
+    "model": "Torque Sensor",
+    "name_zh": "Crane 扭矩傳感器",
+    "description": "Precision torque sensor for Crane measurement systems with high accuracy and reliability",
+    "specs": {
+      "type": "torque sensor",
+      "accuracy": "high precision",
+      "brand": "Crane"
+    },
+    "url": "https://www.toposc.com/product-torque-crane-sensor",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~138/product~162/Crane-Sensor.webp",
+    "tags": [
+      "Crane",
+      "BMS",
+      "torque sensor",
+      "precision",
+      "measurement",
+      "sensor",
+      "扭矩傳感器"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "automotive",
+      "aerospace",
+      "electronics"
+    ],
+    "description_zh": "Crane 扭矩傳感器",
+    "specs_zh": {
+      "type": "扭力感測器",
+      "accuracy": "高精度",
+      "brand": "Crane"
+    },
+    "tags_zh": [
+      "Crane",
+      "BMS",
+      "torque sensor",
+      "精密",
+      "量測",
+      "感測器",
+      "扭矩傳感器"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "汽車製造",
+      "航太工業",
+      "電子組裝"
+    ]
+  },
+  {
+    "id": "CRANE-TORQUE-WRENCH",
+    "brand": "Crane/BMS",
+    "category": "扭矩量測校驗工具",
+    "category_en": "Torque Measurement & Calibration",
+    "subcategory": "Crane系列",
+    "subcategory_en": "Crane Products",
+    "model": "Torque Wrench",
+    "name_zh": "Crane 扭力扳手",
+    "description": "Calibrated torque wrench for manual fastening with integrated data logging capabilities",
+    "specs": {
+      "type": "torque wrench",
+      "feature": "data logging",
+      "calibrated": true
+    },
+    "url": "https://www.toposc.com/product-torque-crane-wrench",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~138/product~162/Crane-Wrench.webp",
+    "tags": [
+      "Crane",
+      "BMS",
+      "torque wrench",
+      "calibrated",
+      "data logging",
+      "manual",
+      "扭力扳手"
+    ],
+    "industry_tags": [
+      "maintenance",
+      "precision assembly",
+      "general manufacturing"
+    ],
+    "description_zh": "Crane 扭力扳手",
+    "specs_zh": {
+      "type": "扭力扳手",
+      "feature": "數據記錄",
+      "calibrated": "是"
+    },
+    "tags_zh": [
+      "Crane",
+      "BMS",
+      "torque wrench",
+      "calibrated",
+      "data logging",
+      "manual",
+      "扭力扳手"
+    ],
+    "industry_tags_zh": [
+      "維修保養",
+      "精密組裝",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "HANTAS-EZITORQ-BUILDIN",
+    "brand": "HANTAS",
+    "category": "扭矩量測校驗工具",
+    "category_en": "Torque Measurement & Calibration",
+    "subcategory": "HANTAS EZ Torq III",
+    "subcategory_en": "HANTAS EZ Torq III",
+    "model": "EZ Torq III Built-in",
+    "name_zh": "HANTAS EZ Torq III Build-in內建",
+    "description": "HANTAS EZ Torq III with built-in torque measurement sensor for integrated fastening and monitoring",
+    "specs": {
+      "type": "torque wrench",
+      "measurement": "built-in",
+      "model": "EZ Torq III"
+    },
+    "url": "https://www.toposc.com/product-torque-hantas-ezitorq-buildin",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~138/product~163/HANTAS-EZ-Torq.webp",
+    "tags": [
+      "HANTAS",
+      "EZ Torq III",
+      "built-in sensor",
+      "measurement",
+      "fastening",
+      "扭力校驗"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "automotive",
+      "electronics"
+    ],
+    "description_zh": "HANTAS EZ Torq III Build-in內建",
+    "specs_zh": {
+      "type": "扭力扳手",
+      "measurement": "內建式",
+      "model": "EZ Torq III"
+    },
+    "tags_zh": [
+      "HANTAS",
+      "EZ Torq III",
+      "built-in sensor",
+      "量測",
+      "鎖固",
+      "扭力校驗"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "汽車製造",
+      "電子組裝"
+    ]
+  },
+  {
+    "id": "HANTAS-EZITORQ-BLUETOOTH",
+    "brand": "HANTAS",
+    "category": "扭矩量測校驗工具",
+    "category_en": "Torque Measurement & Calibration",
+    "subcategory": "HANTAS EZ Torq III",
+    "subcategory_en": "HANTAS EZ Torq III",
+    "model": "EZ Torq III Bluetooth",
+    "name_zh": "HANTAS EZ Torq III Bluetooth藍芽",
+    "description": "HANTAS EZ Torq III with Bluetooth connectivity for wireless data transmission to mobile devices",
+    "specs": {
+      "type": "torque wrench",
+      "connectivity": "Bluetooth",
+      "model": "EZ Torq III",
+      "wireless": true
+    },
+    "url": "https://www.toposc.com/product-torque-hantas-ezitorq-bluetooth",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~138/product~163/HANTAS-EZ-Torq-BT.webp",
+    "tags": [
+      "HANTAS",
+      "EZ Torq III",
+      "Bluetooth",
+      "wireless",
+      "mobile",
+      "measurement",
+      "藍芽"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "automotive",
+      "electronics"
+    ],
+    "description_zh": "HANTAS EZ Torq III Bluetooth藍芽",
+    "specs_zh": {
+      "type": "扭力扳手",
+      "connectivity": "藍牙",
+      "model": "EZ Torq III",
+      "wireless": "是"
+    },
+    "tags_zh": [
+      "HANTAS",
+      "EZ Torq III",
+      "藍牙",
+      "無線",
+      "mobile",
+      "量測",
+      "藍芽"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "汽車製造",
+      "電子組裝"
+    ]
+  },
+  {
+    "id": "HANTAS-EZITORQ-BUILDOUT",
+    "brand": "HANTAS",
+    "category": "扭矩量測校驗工具",
+    "category_en": "Torque Measurement & Calibration",
+    "subcategory": "HANTAS EZ Torq III",
+    "subcategory_en": "HANTAS EZ Torq III",
+    "model": "EZ Torq III Build-out",
+    "name_zh": "HANTAS EZ Torq III Build-out延伸",
+    "description": "HANTAS EZ Torq III with external sensor extension for flexible measurement in hard-to-reach areas",
+    "specs": {
+      "type": "torque wrench",
+      "measurement": "external extension",
+      "model": "EZ Torq III",
+      "flexibility": "high"
+    },
+    "url": "https://www.toposc.com/product-torque-hantas-ezitorq-buildout",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~138/product~163/HANTAS-EZ-Torq-EXT.webp",
+    "tags": [
+      "HANTAS",
+      "EZ Torq III",
+      "external sensor",
+      "extension",
+      "measurement",
+      "flexible",
+      "延伸"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "aerospace",
+      "automotive"
+    ],
+    "description_zh": "HANTAS EZ Torq III Build-out延伸",
+    "specs_zh": {
+      "type": "扭力扳手",
+      "measurement": "外接延伸",
+      "model": "EZ Torq III",
+      "flexibility": "高速"
+    },
+    "tags_zh": [
+      "HANTAS",
+      "EZ Torq III",
+      "external sensor",
+      "extension",
+      "量測",
+      "flexible",
+      "延伸"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "航太工業",
+      "汽車製造"
+    ]
+  },
+  {
+    "id": "BMS-DIGITAL-WRENCH",
+    "brand": "BMS/Crane",
+    "category": "扭矩量測校驗工具",
+    "category_en": "Torque Measurement & Calibration",
+    "subcategory": "BMS系列",
+    "subcategory_en": "BMS Series",
+    "model": "Digital Torque Wrench",
+    "name_zh": "BMS電子扭力校驗扳手",
+    "description": "BMS electronic torque verification wrench with digital display for precise fastening control and documentation",
+    "specs": {
+      "type": "digital torque wrench",
+      "display": "digital",
+      "feature": "documentation"
+    },
+    "url": "https://www.toposc.com/product-torque-bms-digital",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~138/product~164/BMS-Digital-Wrench.webp",
+    "tags": [
+      "BMS",
+      "Crane",
+      "digital wrench",
+      "electronic",
+      "torque control",
+      "documentation",
+      "電子扭力校驗"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "maintenance",
+      "automotive",
+      "general manufacturing"
+    ],
+    "description_zh": "BMS電子扭力校驗扳手",
+    "specs_zh": {
+      "type": "digital torque wrench",
+      "display": "數位",
+      "feature": "文件管理"
+    },
+    "tags_zh": [
+      "BMS",
+      "Crane",
+      "digital wrench",
+      "electronic",
+      "torque control",
+      "documentation",
+      "電子扭力校驗"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "維修保養",
+      "汽車製造",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "IR-BRF30PB-20",
+    "brand": "Ingersoll Rand",
+    "category": "拉釘/鉚釘工具",
+    "category_en": "Rivet Tools",
+    "subcategory": "智慧拉釘工具",
+    "subcategory_en": "Smart Rivet Tools",
+    "model": "BRF30PB-20",
+    "name_zh": "BRF30PB-20 智慧拉釘工具",
+    "description": "Ingersoll Rand intelligent rivet tool with integrated smart fastening control for consistent joint quality",
+    "specs": {
+      "type": "rivet tool",
+      "model": "BRF30PB-20",
+      "technology": "smart control"
+    },
+    "url": "https://www.toposc.com/product-rivets-ir-brf30pb-20",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~139/product~149/IR-BRF30PB-20.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "BRF30PB-20",
+      "rivet tool",
+      "smart",
+      "intelligent",
+      "fastening",
+      "拉釘工具"
+    ],
+    "industry_tags": [
+      "aerospace",
+      "automotive",
+      "heavy industry"
+    ],
+    "description_zh": "BRF30PB-20 智慧拉釘工具",
+    "specs_zh": {
+      "type": "拉釘工具",
+      "model": "BRF30PB-20",
+      "technology": "智慧控制"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "BRF30PB-20",
+      "拉釘工具",
+      "智能",
+      "智慧型",
+      "鎖固",
+      "拉釘工具"
+    ],
+    "industry_tags_zh": [
+      "航太工業",
+      "汽車製造",
+      "重工業"
+    ]
+  },
+  {
+    "id": "IR-PB2500-SMART",
+    "brand": "Ingersoll Rand",
+    "category": "拉釘/鉚釘工具",
+    "category_en": "Rivet Tools",
+    "subcategory": "無線智慧拉釘工具",
+    "subcategory_en": "Wireless Smart Rivet Tools",
+    "model": "PB2500 Smart",
+    "name_zh": "PB2500 Smart 無線智慧拉釘工具",
+    "description": "Wireless intelligent rivet tool with data connectivity for real-time quality monitoring of riveting operations",
+    "specs": {
+      "type": "cordless rivet tool",
+      "model": "PB2500",
+      "feature": "wireless smart",
+      "connectivity": true
+    },
+    "url": "https://www.toposc.com/product-rivets-ir-pb2500-smart",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~139/product~149/IR-PB2500-Smart.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "PB2500",
+      "cordless",
+      "wireless",
+      "smart rivet",
+      "intelligent",
+      "無線拉釘工具"
+    ],
+    "industry_tags": [
+      "aerospace",
+      "automotive"
+    ],
+    "description_zh": "PB2500 Smart 無線智慧拉釘工具",
+    "specs_zh": {
+      "type": "cordless rivet tool",
+      "model": "PB2500",
+      "feature": "wireless smart",
+      "connectivity": "是"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "PB2500",
+      "無線",
+      "無線",
+      "smart rivet",
+      "智慧型",
+      "無線拉釘工具"
+    ],
+    "industry_tags_zh": [
+      "航太工業",
+      "汽車製造"
+    ]
+  },
+  {
+    "id": "IR-PROSET-XTN20",
+    "brand": "Ingersoll Rand",
+    "category": "拉釘/鉚釘工具",
+    "category_en": "Rivet Tools",
+    "subcategory": "液壓氣動拉帽槍",
+    "subcategory_en": "Hydraulic Pneumatic Nutsetters",
+    "model": "ProSet XTN20",
+    "name_zh": "ProSet®XTN20 液壓氣動拉帽槍",
+    "description": "ProSet XTN20 hybrid hydraulic-pneumatic rivet gun for heavy-duty aviation and aerospace applications",
+    "specs": {
+      "type": "rivet nutgun",
+      "model": "XTN20",
+      "power": "hybrid hydraulic-pneumatic"
+    },
+    "url": "https://www.toposc.com/product-rivets-ir-proset-xtn20",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~139/product~150/IR-ProSet-XTN20.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "ProSet",
+      "XTN20",
+      "hydraulic",
+      "pneumatic",
+      "rivet",
+      "heavy-duty",
+      "拉帽槍"
+    ],
+    "industry_tags": [
+      "aerospace",
+      "aviation",
+      "heavy industry"
+    ],
+    "description_zh": "ProSet®XTN20 液壓氣動拉帽槍",
+    "specs_zh": {
+      "type": "rivet nutgun",
+      "model": "XTN20",
+      "power": "油氣混合"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "ProSet",
+      "XTN20",
+      "hydraulic",
+      "氣動",
+      "拉釘",
+      "重型工業",
+      "拉帽槍"
+    ],
+    "industry_tags_zh": [
+      "航太工業",
+      "航空工業",
+      "重工業"
+    ]
+  },
+  {
+    "id": "IR-PROSET-PB3400",
+    "brand": "Ingersoll Rand",
+    "category": "拉釘/鉚釘工具",
+    "category_en": "Rivet Tools",
+    "subcategory": "ProSet系列",
+    "subcategory_en": "ProSet Series",
+    "model": "ProSet PB3400",
+    "name_zh": "ProSet®PB3400 拉釘工具",
+    "description": "ProSet PB3400 professional-grade rivet tool for reliable fastening in demanding manufacturing environments",
+    "specs": {
+      "type": "rivet tool",
+      "series": "ProSet",
+      "model": "PB3400",
+      "grade": "professional"
+    },
+    "url": "https://www.toposc.com/product-rivets-ir-proset-pb3400",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~139/product~150/IR-ProSet-PB3400.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "ProSet",
+      "PB3400",
+      "professional",
+      "rivet tool",
+      "reliable",
+      "拉釘工具"
+    ],
+    "industry_tags": [
+      "aerospace",
+      "automotive",
+      "heavy industry"
+    ],
+    "description_zh": "ProSet®PB3400 拉釘工具",
+    "specs_zh": {
+      "type": "拉釘工具",
+      "series": "ProSet",
+      "model": "PB3400",
+      "grade": "專業級"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "ProSet",
+      "PB3400",
+      "專業級",
+      "拉釘工具",
+      "reliable",
+      "拉釘工具"
+    ],
+    "industry_tags_zh": [
+      "航太工業",
+      "汽車製造",
+      "重工業"
+    ]
+  },
+  {
+    "id": "IR-PROSET-PB2500-S",
+    "brand": "Ingersoll Rand",
+    "category": "拉釘/鉚釘工具",
+    "category_en": "Rivet Tools",
+    "subcategory": "ProSet系列",
+    "subcategory_en": "ProSet Series",
+    "model": "ProSet PB2500",
+    "name_zh": "ProSet®PB2500 拉釘工具",
+    "description": "ProSet PB2500 mid-range rivet tool with consistent fastening quality for general manufacturing",
+    "specs": {
+      "type": "rivet tool",
+      "series": "ProSet",
+      "model": "PB2500"
+    },
+    "url": "https://www.toposc.com/product-rivets-ir-proset-pb2500",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~139/product~150/IR-ProSet-PB2500.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "ProSet",
+      "PB2500",
+      "mid-range",
+      "consistent quality",
+      "rivet tool",
+      "拉釘工具"
+    ],
+    "industry_tags": [
+      "automotive",
+      "general manufacturing"
+    ],
+    "description_zh": "ProSet®PB2500 拉釘工具",
+    "specs_zh": {
+      "type": "拉釘工具",
+      "series": "ProSet",
+      "model": "PB2500"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "ProSet",
+      "PB2500",
+      "mid-range",
+      "consistent quality",
+      "拉釘工具",
+      "拉釘工具"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "IR-PROSET-XT1",
+    "brand": "Ingersoll Rand",
+    "category": "拉釘/鉚釘工具",
+    "category_en": "Rivet Tools",
+    "subcategory": "ProSet系列",
+    "subcategory_en": "ProSet Series",
+    "model": "ProSet XT1",
+    "name_zh": "ProSet® XT1 拉釘工具",
+    "description": "ProSet XT1 compact entry-level rivet tool for light to medium fastening applications",
+    "specs": {
+      "type": "rivet tool",
+      "series": "ProSet",
+      "model": "XT1",
+      "capacity": "light-medium"
+    },
+    "url": "https://www.toposc.com/product-rivets-ir-proset-xt1",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~139/product~150/IR-ProSet-XT1.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "ProSet",
+      "XT1",
+      "compact",
+      "entry-level",
+      "rivet tool",
+      "拉釘工具"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "electronics"
+    ],
+    "description_zh": "ProSet® XT1 拉釘工具",
+    "specs_zh": {
+      "type": "拉釘工具",
+      "series": "ProSet",
+      "model": "XT1",
+      "capacity": "輕中型"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "ProSet",
+      "XT1",
+      "緊湊型",
+      "entry-level",
+      "拉釘工具",
+      "拉釘工具"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "電子組裝"
+    ]
+  },
+  {
+    "id": "IR-PROSET-XT2",
+    "brand": "Ingersoll Rand",
+    "category": "拉釘/鉚釘工具",
+    "category_en": "Rivet Tools",
+    "subcategory": "ProSet系列",
+    "subcategory_en": "ProSet Series",
+    "model": "ProSet XT2",
+    "name_zh": "ProSet® XT2 拉釘工具",
+    "description": "ProSet XT2 intermediate rivet tool for medium fastening operations with improved power delivery",
+    "specs": {
+      "type": "rivet tool",
+      "series": "ProSet",
+      "model": "XT2",
+      "capacity": "medium"
+    },
+    "url": "https://www.toposc.com/product-rivets-ir-proset-xt2",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~139/product~150/IR-ProSet-XT2.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "ProSet",
+      "XT2",
+      "intermediate",
+      "medium capacity",
+      "rivet tool",
+      "拉釘工具"
+    ],
+    "industry_tags": [
+      "automotive",
+      "general manufacturing"
+    ],
+    "description_zh": "ProSet® XT2 拉釘工具",
+    "specs_zh": {
+      "type": "拉釘工具",
+      "series": "ProSet",
+      "model": "XT2",
+      "capacity": "中型"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "ProSet",
+      "XT2",
+      "intermediate",
+      "medium capacity",
+      "拉釘工具",
+      "拉釘工具"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "IR-PROSET-XT3",
+    "brand": "Ingersoll Rand",
+    "category": "拉釘/鉚釘工具",
+    "category_en": "Rivet Tools",
+    "subcategory": "ProSet系列",
+    "subcategory_en": "ProSet Series",
+    "model": "ProSet XT3",
+    "name_zh": "ProSet® XT3 拉釘工具",
+    "description": "ProSet XT3 heavy-duty rivet tool for demanding aerospace and industrial applications",
+    "specs": {
+      "type": "rivet tool",
+      "series": "ProSet",
+      "model": "XT3",
+      "capacity": "heavy",
+      "grade": "heavy-duty"
+    },
+    "url": "https://www.toposc.com/product-rivets-ir-proset-xt3",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~139/product~150/IR-ProSet-XT3.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "ProSet",
+      "XT3",
+      "heavy-duty",
+      "demanding",
+      "rivet tool",
+      "拉釘工具"
+    ],
+    "industry_tags": [
+      "aerospace",
+      "heavy industry",
+      "automotive"
+    ],
+    "description_zh": "ProSet® XT3 拉釘工具",
+    "specs_zh": {
+      "type": "拉釘工具",
+      "series": "ProSet",
+      "model": "XT3",
+      "capacity": "重型",
+      "grade": "重型工業級"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "ProSet",
+      "XT3",
+      "重型工業",
+      "demanding",
+      "拉釘工具",
+      "拉釘工具"
+    ],
+    "industry_tags_zh": [
+      "航太工業",
+      "重工業",
+      "汽車製造"
+    ]
+  },
+  {
+    "id": "IR-PROSET-XT4",
+    "brand": "Ingersoll Rand",
+    "category": "拉釘/鉚釘工具",
+    "category_en": "Rivet Tools",
+    "subcategory": "ProSet系列",
+    "subcategory_en": "ProSet Series",
+    "model": "ProSet XT4",
+    "name_zh": "ProSet® XT4 拉釘工具",
+    "description": "ProSet XT4 premium rivet tool for critical aerospace fastening with maximum reliability and precision",
+    "specs": {
+      "type": "rivet tool",
+      "series": "ProSet",
+      "model": "XT4",
+      "capacity": "very heavy",
+      "premium": true
+    },
+    "url": "https://www.toposc.com/product-rivets-ir-proset-xt4",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~139/product~150/IR-ProSet-XT4.webp",
+    "tags": [
+      "Ingersoll Rand",
+      "ProSet",
+      "XT4",
+      "premium",
+      "critical aerospace",
+      "reliability",
+      "拉釘工具"
+    ],
+    "industry_tags": [
+      "aerospace",
+      "aviation"
+    ],
+    "description_zh": "ProSet® XT4 拉釘工具",
+    "specs_zh": {
+      "type": "拉釘工具",
+      "series": "ProSet",
+      "model": "XT4",
+      "capacity": "超重型",
+      "premium": "是"
+    },
+    "tags_zh": [
+      "Ingersoll Rand",
+      "ProSet",
+      "XT4",
+      "premium",
+      "critical aerospace",
+      "reliability",
+      "拉釘工具"
+    ],
+    "industry_tags_zh": [
+      "航太工業",
+      "航空工業"
+    ]
+  },
+  {
+    "id": "DELTA-ESP-S",
+    "brand": "台達/Delta",
+    "category": "伺服壓床",
+    "category_en": "Servo Press",
+    "subcategory": "標準型",
+    "subcategory_en": "Standard Type",
+    "model": "AM-ESP S Series",
+    "name_zh": "AM-ESP S系列 標準型伺服壓床",
+    "description": "Delta AM-ESP S series standard servo press with precision force and stroke control for assembly operations",
+    "specs": {
+      "type": "servo press",
+      "series": "ESP S",
+      "brand": "Delta",
+      "type_variant": "standard"
+    },
+    "url": "https://www.toposc.com/product-servo-press-delta-esp-s",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~135/product~141/product~153/Delta-ESP-S.webp",
+    "tags": [
+      "Delta",
+      "台達",
+      "AM-ESP",
+      "S series",
+      "servo press",
+      "standard",
+      "伺服壓床"
+    ],
+    "industry_tags": [
+      "automotive",
+      "electronics",
+      "precision assembly",
+      "general manufacturing"
+    ],
+    "description_zh": "AM-ESP S系列 標準型伺服壓床",
+    "specs_zh": {
+      "type": "伺服壓床",
+      "series": "ESP S",
+      "brand": "Delta",
+      "type_variant": "standard"
+    },
+    "tags_zh": [
+      "Delta",
+      "台達",
+      "AM-ESP",
+      "S series",
+      "伺服壓床",
+      "standard",
+      "伺服壓床"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "電子組裝",
+      "精密組裝",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "DELTA-ESP-E-SINGLE",
+    "brand": "台達/Delta",
+    "category": "伺服壓床",
+    "category_en": "Servo Press",
+    "subcategory": "單體型",
+    "subcategory_en": "Single Frame Type",
+    "model": "AM-ESP E Series",
+    "name_zh": "AM-ESP E系列 單體型伺服壓床",
+    "description": "Delta AM-ESP E series single-frame servo press for compact installation in limited space applications",
+    "specs": {
+      "type": "servo press",
+      "series": "ESP E",
+      "brand": "Delta",
+      "frame": "single",
+      "design": "compact"
+    },
+    "url": "https://www.toposc.com/product-servo-press-delta-esp-e-single",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~135/product~141/product~153/Delta-ESP-E-Single.webp",
+    "tags": [
+      "Delta",
+      "台達",
+      "AM-ESP",
+      "E series",
+      "servo press",
+      "single frame",
+      "compact",
+      "伺服壓床"
+    ],
+    "industry_tags": [
+      "electronics",
+      "precision assembly",
+      "general manufacturing"
+    ],
+    "description_zh": "AM-ESP E系列 單體型伺服壓床",
+    "specs_zh": {
+      "type": "伺服壓床",
+      "series": "ESP E",
+      "brand": "Delta",
+      "frame": "single",
+      "design": "緊湊型"
+    },
+    "tags_zh": [
+      "Delta",
+      "台達",
+      "AM-ESP",
+      "E series",
+      "伺服壓床",
+      "single frame",
+      "緊湊型",
+      "伺服壓床"
+    ],
+    "industry_tags_zh": [
+      "電子組裝",
+      "精密組裝",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "DELTA-ESP-E-CYLINDER",
+    "brand": "台達/Delta",
+    "category": "伺服壓床",
+    "category_en": "Servo Press",
+    "subcategory": "電缸型",
+    "subcategory_en": "Electric Cylinder Type",
+    "model": "AM-ESP E Series (Electric Cylinder)",
+    "name_zh": "AM-ESP E系列 電缸型伺服壓床",
+    "description": "Delta AM-ESP E series electric cylinder servo press with precise linear motion for high-speed assembly",
+    "specs": {
+      "type": "servo press",
+      "series": "ESP E",
+      "brand": "Delta",
+      "actuation": "electric cylinder"
+    },
+    "url": "https://www.toposc.com/product-servo-press-delta-esp-e-cylinder",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~135/product~141/product~153/Delta-ESP-E-Cylinder.webp",
+    "tags": [
+      "Delta",
+      "台達",
+      "AM-ESP",
+      "E series",
+      "servo press",
+      "electric cylinder",
+      "high-speed",
+      "伺服壓床"
+    ],
+    "industry_tags": [
+      "automotive",
+      "electronics",
+      "precision assembly"
+    ],
+    "description_zh": "AM-ESP E系列 電缸型伺服壓床",
+    "specs_zh": {
+      "type": "伺服壓床",
+      "series": "ESP E",
+      "brand": "Delta",
+      "actuation": "electric cylinder"
+    },
+    "tags_zh": [
+      "Delta",
+      "台達",
+      "AM-ESP",
+      "E series",
+      "伺服壓床",
+      "electric cylinder",
+      "high-speed",
+      "伺服壓床"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "電子組裝",
+      "精密組裝"
+    ]
+  },
+  {
+    "id": "DELTA-ASP-F",
+    "brand": "台達/Delta",
+    "category": "伺服壓床",
+    "category_en": "Servo Press",
+    "subcategory": "單體型",
+    "subcategory_en": "Single Frame Type",
+    "model": "AM-ASP F Series",
+    "name_zh": "AM-ASP F系列 單體型伺服壓床",
+    "description": "Delta AM-ASP F series single-frame servo press with integrated quality monitoring and feedback systems",
+    "specs": {
+      "type": "servo press",
+      "series": "ASP F",
+      "brand": "Delta",
+      "frame": "single",
+      "feature": "quality monitoring"
+    },
+    "url": "https://www.toposc.com/product-servo-press-delta-asp-f",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~135/product~141/product~154/Delta-ASP-F.webp",
+    "tags": [
+      "Delta",
+      "台達",
+      "AM-ASP",
+      "F series",
+      "servo press",
+      "single frame",
+      "quality monitoring",
+      "伺服壓床"
+    ],
+    "industry_tags": [
+      "automotive",
+      "electronics",
+      "precision assembly",
+      "general manufacturing"
+    ],
+    "description_zh": "AM-ASP F系列 單體型伺服壓床",
+    "specs_zh": {
+      "type": "伺服壓床",
+      "series": "ASP F",
+      "brand": "Delta",
+      "frame": "single",
+      "feature": "quality monitoring"
+    },
+    "tags_zh": [
+      "Delta",
+      "台達",
+      "AM-ASP",
+      "F series",
+      "伺服壓床",
+      "single frame",
+      "quality monitoring",
+      "伺服壓床"
+    ],
+    "industry_tags_zh": [
+      "汽車製造",
+      "電子組裝",
+      "精密組裝",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "DOGA-DPCTOUCH",
+    "brand": "DOGA",
+    "category": "配件",
+    "category_en": "Accessories",
+    "subcategory": "扭力支臂架",
+    "subcategory_en": "Torque Reaction Arms",
+    "model": "DPCTouch",
+    "name_zh": "DPCTouch定位控制系統",
+    "description": "DOGA DPCTouch positioning control system for automated torque arm management with digital feedback",
+    "specs": {
+      "type": "control system",
+      "brand": "DOGA",
+      "feature": "positioning control",
+      "digital": true
+    },
+    "url": "https://www.toposc.com/product-arm-lifting-solutions-doga-dpctouch",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~156/DOGA/DPC-Touch-v2.webp",
+    "tags": [
+      "DOGA",
+      "DPCTouch",
+      "positioning",
+      "control system",
+      "digital",
+      "automated",
+      "定位控制系統"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "automotive",
+      "general manufacturing"
+    ],
+    "description_zh": "DOGA DPCTouch 扭力臂定位控制器，搭載觸控螢幕提供精準的工具位置控制。",
+    "specs_zh": {
+      "type": "control system",
+      "brand": "DOGA",
+      "feature": "positioning control",
+      "digital": "是"
+    },
+    "tags_zh": [
+      "DOGA",
+      "DPCTouch",
+      "positioning",
+      "control system",
+      "數位",
+      "automated",
+      "定位控制系統"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "汽車製造",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "DOGA-DPCTOUCH-ARM",
+    "brand": "DOGA",
+    "category": "配件",
+    "category_en": "Accessories",
+    "subcategory": "扭力支臂架",
+    "subcategory_en": "Torque Reaction Arms",
+    "model": "DPCTouch Torque Arm",
+    "name_zh": "DPCTouch 扭力臂",
+    "description": "DOGA DPCTouch torque reaction arm with integrated positioning control for ergonomic fastening operations",
+    "specs": {
+      "type": "torque reaction arm",
+      "brand": "DOGA",
+      "control": "DPCTouch positioning"
+    },
+    "url": "https://www.toposc.com/product-torque-reaction-arms-doga-dpctouch-arm",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~156/DOGA/POSI-Control.webp",
+    "tags": [
+      "DOGA",
+      "DPCTouch",
+      "torque arm",
+      "reaction arm",
+      "ergonomic",
+      "扭力臂"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "automotive",
+      "general manufacturing"
+    ],
+    "description_zh": "DPCTouch 扭力臂",
+    "specs_zh": {
+      "type": "torque reaction arm",
+      "brand": "DOGA",
+      "control": "DPCTouch 定位控制"
+    },
+    "tags_zh": [
+      "DOGA",
+      "DPCTouch",
+      "扭力臂",
+      "反作用臂",
+      "人體工學",
+      "扭力臂"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "汽車製造",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "DOGA-BA-LINEAR",
+    "brand": "DOGA",
+    "category": "配件",
+    "category_en": "Accessories",
+    "subcategory": "扭力支臂架",
+    "subcategory_en": "Torque Reaction Arms",
+    "model": "BA Linear Series",
+    "name_zh": "BA 線性扭矩反作用臂",
+    "description": "DOGA BA linear torque reaction arm series for horizontal fastening operations with smooth motion control",
+    "specs": {
+      "type": "torque reaction arm",
+      "brand": "DOGA",
+      "series": "BA",
+      "motion": "linear"
+    },
+    "url": "https://www.toposc.com/product-torque-reaction-arms-doga-ba-linear",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~156/DOGA/BA-5-100.webp",
+    "tags": [
+      "DOGA",
+      "BA",
+      "linear",
+      "torque reaction arm",
+      "horizontal fastening",
+      "線性反作用臂"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "automotive",
+      "general manufacturing"
+    ],
+    "description_zh": "BA 線性扭矩反作用臂",
+    "specs_zh": {
+      "type": "torque reaction arm",
+      "brand": "DOGA",
+      "series": "BA",
+      "motion": "線性"
+    },
+    "tags_zh": [
+      "DOGA",
+      "BA",
+      "linear",
+      "torque reaction arm",
+      "horizontal fastening",
+      "線性反作用臂"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "汽車製造",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "DOGA-BA-TWIN",
+    "brand": "DOGA",
+    "category": "配件",
+    "category_en": "Accessories",
+    "subcategory": "扭力支臂架",
+    "subcategory_en": "Torque Reaction Arms",
+    "model": "BA Twin Series",
+    "name_zh": "BA Twin系列 雙軸扭矩反作用臂",
+    "description": "DOGA BA Twin dual-axis torque reaction arm system for complex fastening geometries",
+    "specs": {
+      "type": "torque reaction arm",
+      "brand": "DOGA",
+      "series": "BA Twin",
+      "axes": "dual"
+    },
+    "url": "https://www.toposc.com/product-torque-reaction-arms-doga-ba-twin",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~156/DOGA/BA-Twin.webp",
+    "tags": [
+      "DOGA",
+      "BA Twin",
+      "dual-axis",
+      "torque reaction arm",
+      "complex geometry",
+      "雙軸反作用臂"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "aerospace",
+      "automotive"
+    ],
+    "description_zh": "DOGA BA Twin 雙臂扭力臂，雙平行連桿設計提供更穩定的工具支撐。",
+    "specs_zh": {
+      "type": "torque reaction arm",
+      "brand": "DOGA",
+      "series": "BA Twin",
+      "axes": "dual"
+    },
+    "tags_zh": [
+      "DOGA",
+      "BA Twin",
+      "雙軸",
+      "torque reaction arm",
+      "complex geometry",
+      "雙軸反作用臂"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "航太工業",
+      "汽車製造"
+    ]
+  },
+  {
+    "id": "DOGA-C-SERIES",
+    "brand": "DOGA",
+    "category": "配件",
+    "category_en": "Accessories",
+    "subcategory": "扭力支臂架",
+    "subcategory_en": "Torque Reaction Arms",
+    "model": "C Series",
+    "name_zh": "C系列 滑動扭矩反作用臂",
+    "description": "DOGA C series sliding torque reaction arm for flexible positioning in assembly workstations",
+    "specs": {
+      "type": "torque reaction arm",
+      "brand": "DOGA",
+      "series": "C",
+      "motion": "sliding"
+    },
+    "url": "https://www.toposc.com/product-torque-reaction-arms-doga-c-series",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~156/DOGA/C-Series.webp",
+    "tags": [
+      "DOGA",
+      "C series",
+      "sliding",
+      "torque reaction arm",
+      "flexible positioning",
+      "滑動反作用臂"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "general manufacturing"
+    ],
+    "description_zh": "C系列 滑動扭矩反作用臂",
+    "specs_zh": {
+      "type": "torque reaction arm",
+      "brand": "DOGA",
+      "series": "C",
+      "motion": "滑動"
+    },
+    "tags_zh": [
+      "DOGA",
+      "C series",
+      "sliding",
+      "torque reaction arm",
+      "flexible positioning",
+      "滑動反作用臂"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "DOGA-SLIDER",
+    "brand": "DOGA",
+    "category": "配件",
+    "category_en": "Accessories",
+    "subcategory": "扭力支臂架",
+    "subcategory_en": "Torque Reaction Arms",
+    "model": "SLIDER Series",
+    "name_zh": "SLIDER系列 懸吊式平衡手臂",
+    "description": "DOGA SLIDER series suspended balance arm for overhead fastening with counterbalanced load support",
+    "specs": {
+      "type": "balance arm",
+      "brand": "DOGA",
+      "series": "SLIDER",
+      "suspension": "overhead"
+    },
+    "url": "https://www.toposc.com/product-torque-reaction-arms-doga-slider",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~156/DOGA/SLIDER.webp",
+    "tags": [
+      "DOGA",
+      "SLIDER",
+      "suspended",
+      "balance arm",
+      "overhead",
+      "counterbalanced",
+      "懸吊式平衡手臂"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "automotive",
+      "assembly"
+    ],
+    "description_zh": "SLIDER系列 懸吊式平衡手臂",
+    "specs_zh": {
+      "type": "平衡臂",
+      "brand": "DOGA",
+      "series": "SLIDER",
+      "suspension": "高架懸吊"
+    },
+    "tags_zh": [
+      "DOGA",
+      "SLIDER",
+      "suspended",
+      "平衡臂",
+      "高架式",
+      "counterbalanced",
+      "懸吊式平衡手臂"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "汽車製造",
+      "組裝產業"
+    ]
+  },
+  {
+    "id": "DOGA-BA-R",
+    "brand": "DOGA",
+    "category": "配件",
+    "category_en": "Accessories",
+    "subcategory": "扭力支臂架",
+    "subcategory_en": "Torque Reaction Arms",
+    "model": "BA-R Series",
+    "name_zh": "BA-R系列 關節式反作用力手臂",
+    "description": "DOGA BA-R series articulated reaction arm for multi-directional fastening operations with flexible reach",
+    "specs": {
+      "type": "reaction arm",
+      "brand": "DOGA",
+      "series": "BA-R",
+      "articulation": "multi-directional"
+    },
+    "url": "https://www.toposc.com/product-torque-reaction-arms-doga-bar",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~156/DOGA/BA-R.webp",
+    "tags": [
+      "DOGA",
+      "BA-R",
+      "articulated",
+      "reaction arm",
+      "multi-directional",
+      "關節式反作用力手臂"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "automotive",
+      "aerospace"
+    ],
+    "description_zh": "DOGA BA-R 反作用臂，吸收工具反作用力保護操作者安全。",
+    "specs_zh": {
+      "type": "反作用臂",
+      "brand": "DOGA",
+      "series": "BA-R",
+      "articulation": "多向"
+    },
+    "tags_zh": [
+      "DOGA",
+      "BA-R",
+      "articulated",
+      "反作用臂",
+      "multi-directional",
+      "關節式反作用力手臂"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "汽車製造",
+      "航太工業"
+    ]
+  },
+  {
+    "id": "DOGA-SLIDER-BAR",
+    "brand": "DOGA",
+    "category": "配件",
+    "category_en": "Accessories",
+    "subcategory": "扭力支臂架",
+    "subcategory_en": "Torque Reaction Arms",
+    "model": "SLIDER BA-R Series",
+    "name_zh": "SLIDER BA-R 系列伸縮臂",
+    "description": "DOGA SLIDER BA-R series telescopic reaction arm combining suspension and articulation for complex layouts",
+    "specs": {
+      "type": "reaction arm",
+      "brand": "DOGA",
+      "series": "SLIDER BA-R",
+      "feature": "telescopic"
+    },
+    "url": "https://www.toposc.com/product-torque-reaction-arms-doga-slider-bar",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~156/DOGA/SLIDER-BA-R.webp",
+    "tags": [
+      "DOGA",
+      "SLIDER BA-R",
+      "telescopic",
+      "reaction arm",
+      "articulated",
+      "suspension",
+      "伸縮臂"
+    ],
+    "industry_tags": [
+      "precision assembly",
+      "automotive",
+      "aerospace"
+    ],
+    "description_zh": "SLIDER BA-R 系列伸縮臂",
+    "specs_zh": {
+      "type": "反作用臂",
+      "brand": "DOGA",
+      "series": "SLIDER BA-R",
+      "feature": "telescopic"
+    },
+    "tags_zh": [
+      "DOGA",
+      "SLIDER BA-R",
+      "telescopic",
+      "反作用臂",
+      "articulated",
+      "懸吊",
+      "伸縮臂"
+    ],
+    "industry_tags_zh": [
+      "精密組裝",
+      "汽車製造",
+      "航太工業"
+    ]
+  },
+  {
+    "id": "DOGA-DMF",
+    "brand": "DOGA",
+    "category": "配件",
+    "category_en": "Accessories",
+    "subcategory": "扭力支臂架",
+    "subcategory_en": "Torque Reaction Arms",
+    "model": "DMF Series",
+    "name_zh": "DMF系列 碳纖維伸縮臂",
+    "description": "DOGA DMF series carbon-fiber telescopic reaction arm for lightweight strength and reduced fatigue",
+    "specs": {
+      "type": "reaction arm",
+      "brand": "DOGA",
+      "series": "DMF",
+      "material": "carbon-fiber",
+      "feature": "telescopic"
+    },
+    "url": "https://www.toposc.com/product-torque-reaction-arms-doga-dmf",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~156/DOGA/DMF.webp",
+    "tags": [
+      "DOGA",
+      "DMF",
+      "carbon-fiber",
+      "telescopic",
+      "lightweight",
+      "reaction arm",
+      "碳纖維伸縮臂"
+    ],
+    "industry_tags": [
+      "aerospace",
+      "precision assembly"
+    ],
+    "description_zh": "DMF系列 碳纖維伸縮臂",
+    "specs_zh": {
+      "type": "反作用臂",
+      "brand": "DOGA",
+      "series": "DMF",
+      "material": "碳纖維",
+      "feature": "telescopic"
+    },
+    "tags_zh": [
+      "DOGA",
+      "DMF",
+      "carbon-fiber",
+      "telescopic",
+      "輕量型",
+      "反作用臂",
+      "碳纖維伸縮臂"
+    ],
+    "industry_tags_zh": [
+      "航太工業",
+      "精密組裝"
+    ]
+  },
+  {
+    "id": "OSC-ARMASSIST-VA2",
+    "brand": "OSC",
+    "category": "配件",
+    "category_en": "Accessories",
+    "subcategory": "起子輔助手臂",
+    "subcategory_en": "Screwdriver Support Arms",
+    "model": "VA2",
+    "name_zh": "OSC 起子輔助手臂 VA2",
+    "description": "OSC VA2 screwdriver support arm for ergonomic positioning and load reduction in precision fastening",
+    "specs": {
+      "type": "support arm",
+      "brand": "OSC",
+      "model": "VA2",
+      "application": "screwdriver support"
+    },
+    "url": "https://www.toposc.com/product-accessories-osc-armassist-va2",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~172/OSC-VA2.webp",
+    "tags": [
+      "OSC",
+      "VA2",
+      "support arm",
+      "screwdriver",
+      "ergonomic",
+      "positioning",
+      "起子輔助手臂"
+    ],
+    "industry_tags": [
+      "electronics",
+      "precision assembly",
+      "general manufacturing"
+    ],
+    "description_zh": "OSC 起子輔助手臂 VA2",
+    "specs_zh": {
+      "type": "support arm",
+      "brand": "OSC",
+      "model": "VA2",
+      "application": "screwdriver support"
+    },
+    "tags_zh": [
+      "OSC",
+      "VA2",
+      "support arm",
+      "螺絲起子",
+      "人體工學",
+      "positioning",
+      "起子輔助手臂"
+    ],
+    "industry_tags_zh": [
+      "電子組裝",
+      "精密組裝",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "OHTAKE-NJ",
+    "brand": "OHTAKE",
+    "category": "自動螺絲供料機",
+    "category_en": "Automatic Screw Feeders",
+    "subcategory": "NJ/NJR系列",
+    "subcategory_en": "NJ Series",
+    "model": "NJ/NJR Series",
+    "name_zh": "NJ/NJR 系列自動螺絲供料機",
+    "description": "OHTAKE NJ/NJR series automatic screw feeder for reliable and consistent screw supply in assembly operations",
+    "specs": {
+      "type": "screw feeder",
+      "brand": "OHTAKE",
+      "series": "NJ/NJR"
+    },
+    "url": "https://www.toposc.com/product-screw-feeders-ohtake-nj",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~155/OHTAKE-NJ.webp",
+    "tags": [
+      "OHTAKE",
+      "QUICHER",
+      "NJ",
+      "NJR",
+      "screw feeder",
+      "automatic",
+      "螺絲供料機"
+    ],
+    "industry_tags": [
+      "electronics",
+      "general manufacturing",
+      "precision assembly"
+    ],
+    "description_zh": "OHTAKE NJ/NJR 系列自動螺絲供料機，振動供料搭配軌道排列，穩定供應螺絲。",
+    "specs_zh": {
+      "type": "螺絲供料機",
+      "brand": "OHTAKE",
+      "series": "NJ/NJR"
+    },
+    "tags_zh": [
+      "OHTAKE",
+      "QUICHER",
+      "NJ",
+      "NJR",
+      "螺絲供料機",
+      "automatic",
+      "螺絲供料機"
+    ],
+    "industry_tags_zh": [
+      "電子組裝",
+      "一般製造業",
+      "精密組裝"
+    ]
+  },
+  {
+    "id": "OHTAKE-NSB",
+    "brand": "OHTAKE",
+    "category": "自動螺絲供料機",
+    "category_en": "Automatic Screw Feeders",
+    "subcategory": "NSB/NSR系列",
+    "subcategory_en": "NSB Series",
+    "model": "NSB/NSR Series",
+    "name_zh": "NSB/NSR 系列自動螺絲供料機",
+    "description": "OHTAKE NSB/NSR series high-speed screw feeder for high-volume production with precision positioning",
+    "specs": {
+      "type": "screw feeder",
+      "brand": "OHTAKE",
+      "series": "NSB/NSR",
+      "speed": "high"
+    },
+    "url": "https://www.toposc.com/product-screw-feeders-ohtake-nsb",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~155/OHTAKE-NSB.webp",
+    "tags": [
+      "OHTAKE",
+      "QUICHER",
+      "NSB",
+      "NSR",
+      "high-speed",
+      "screw feeder",
+      "production",
+      "螺絲供料機"
+    ],
+    "industry_tags": [
+      "electronics",
+      "automotive",
+      "high-volume manufacturing"
+    ],
+    "description_zh": "NSB/NSR 系列自動螺絲供料機",
+    "specs_zh": {
+      "type": "螺絲供料機",
+      "brand": "OHTAKE",
+      "series": "NSB/NSR",
+      "speed": "高速"
+    },
+    "tags_zh": [
+      "OHTAKE",
+      "QUICHER",
+      "NSB",
+      "NSR",
+      "high-speed",
+      "螺絲供料機",
+      "production",
+      "螺絲供料機"
+    ],
+    "industry_tags_zh": [
+      "電子組裝",
+      "汽車製造",
+      "大量生產製造"
+    ]
+  },
+  {
+    "id": "OHTAKE-NSBI",
+    "brand": "OHTAKE",
+    "category": "自動螺絲供料機",
+    "category_en": "Automatic Screw Feeders",
+    "subcategory": "複合型",
+    "subcategory_en": "Composite Series",
+    "model": "NSBI/NSRI Series",
+    "name_zh": "NSBI/NSRI 系列複合型自動螺絲供料機",
+    "description": "OHTAKE NSBI/NSRI series composite screw feeder for multi-size fastening with single unit operation",
+    "specs": {
+      "type": "screw feeder",
+      "brand": "OHTAKE",
+      "series": "NSBI/NSRI",
+      "feature": "multi-size"
+    },
+    "url": "https://www.toposc.com/product-screw-feeders-ohtake-nsbi",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~155/OHTAKE-NSBI.webp",
+    "tags": [
+      "OHTAKE",
+      "QUICHER",
+      "NSBI",
+      "NSRI",
+      "composite",
+      "multi-size",
+      "screw feeder",
+      "螺絲供料機"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "electronics",
+      "precision assembly"
+    ],
+    "description_zh": "NSBI/NSRI 系列複合型自動螺絲供料機",
+    "specs_zh": {
+      "type": "螺絲供料機",
+      "brand": "OHTAKE",
+      "series": "NSBI/NSRI",
+      "feature": "multi-size"
+    },
+    "tags_zh": [
+      "OHTAKE",
+      "QUICHER",
+      "NSBI",
+      "NSRI",
+      "composite",
+      "multi-size",
+      "螺絲供料機",
+      "螺絲供料機"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "電子組裝",
+      "精密組裝"
+    ]
+  },
+  {
+    "id": "OHTAKE-OM26",
+    "brand": "OHTAKE",
+    "category": "自動螺絲供料機",
+    "category_en": "Automatic Screw Feeders",
+    "subcategory": "OM系列",
+    "subcategory_en": "OM Series",
+    "model": "OM-26M/OM-26R Series",
+    "name_zh": "OM-26M/OM-26R系列自動螺絲供料機",
+    "description": "OHTAKE OM-26M/OM-26R series compact disc-type screw feeder for diverse fastening requirements",
+    "specs": {
+      "type": "screw feeder",
+      "brand": "OHTAKE",
+      "series": "OM-26",
+      "design": "disc-type"
+    },
+    "url": "https://www.toposc.com/product-screw-feeders-ohtake-om26",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~155/OHTAKE-OM26.webp",
+    "tags": [
+      "OHTAKE",
+      "QUICHER",
+      "OM-26",
+      "disc-type",
+      "compact",
+      "screw feeder",
+      "螺絲供料機"
+    ],
+    "industry_tags": [
+      "electronics",
+      "general manufacturing"
+    ],
+    "description_zh": "OM-26M/OM-26R系列自動螺絲供料機",
+    "specs_zh": {
+      "type": "螺絲供料機",
+      "brand": "OHTAKE",
+      "series": "OM-26",
+      "design": "碟片式"
+    },
+    "tags_zh": [
+      "OHTAKE",
+      "QUICHER",
+      "OM-26",
+      "disc-type",
+      "緊湊型",
+      "螺絲供料機",
+      "螺絲供料機"
+    ],
+    "industry_tags_zh": [
+      "電子組裝",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "OHTAKE-SS",
+    "brand": "OHTAKE",
+    "category": "自動螺絲供料機",
+    "category_en": "Automatic Screw Feeders",
+    "subcategory": "薄型系列",
+    "subcategory_en": "Slim Series",
+    "model": "SS Series",
+    "name_zh": "SS 系列薄型自動螺絲供料機",
+    "description": "OHTAKE SS series slim-type screw feeder for space-constrained assembly environments with reliable feed",
+    "specs": {
+      "type": "screw feeder",
+      "brand": "OHTAKE",
+      "series": "SS",
+      "design": "slim"
+    },
+    "url": "https://www.toposc.com/product-screw-feeders-ohtake-ss",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~155/OHTAKE-SS.webp",
+    "tags": [
+      "OHTAKE",
+      "QUICHER",
+      "SS",
+      "slim",
+      "compact",
+      "screw feeder",
+      "薄型供料機"
+    ],
+    "industry_tags": [
+      "electronics",
+      "general manufacturing",
+      "precision assembly"
+    ],
+    "description_zh": "OHTAKE SS 系列自動螺絲供料機，適合小型螺絲的自動排列與供應。",
+    "specs_zh": {
+      "type": "螺絲供料機",
+      "brand": "OHTAKE",
+      "series": "SS",
+      "design": "輕薄型"
+    },
+    "tags_zh": [
+      "OHTAKE",
+      "QUICHER",
+      "SS",
+      "slim",
+      "緊湊型",
+      "螺絲供料機",
+      "薄型供料機"
+    ],
+    "industry_tags_zh": [
+      "電子組裝",
+      "一般製造業",
+      "精密組裝"
+    ]
+  },
+  {
+    "id": "OHTAKE-BS",
+    "brand": "OHTAKE",
+    "category": "自動螺絲供料機",
+    "category_en": "Automatic Screw Feeders",
+    "subcategory": "氣吸式系列",
+    "subcategory_en": "Air Suction Series",
+    "model": "BS Series",
+    "name_zh": "BS系列 氣吸式自動螺絲供料機",
+    "description": "OHTAKE BS series air-suction screw feeder for gentle handling and delicate fastener feeding",
+    "specs": {
+      "type": "screw feeder",
+      "brand": "OHTAKE",
+      "series": "BS",
+      "technology": "air suction"
+    },
+    "url": "https://www.toposc.com/product-screw-feeders-ohtake-bs",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~155/OHTAKE-BS.webp",
+    "tags": [
+      "OHTAKE",
+      "QUICHER",
+      "BS",
+      "air suction",
+      "gentle handling",
+      "screw feeder",
+      "氣吸式供料機"
+    ],
+    "industry_tags": [
+      "electronics",
+      "precision assembly",
+      "delicate assembly"
+    ],
+    "description_zh": "BS系列 氣吸式自動螺絲供料機",
+    "specs_zh": {
+      "type": "螺絲供料機",
+      "brand": "OHTAKE",
+      "series": "BS",
+      "technology": "氣吸式"
+    },
+    "tags_zh": [
+      "OHTAKE",
+      "QUICHER",
+      "BS",
+      "air suction",
+      "gentle handling",
+      "螺絲供料機",
+      "氣吸式供料機"
+    ],
+    "industry_tags_zh": [
+      "電子組裝",
+      "精密組裝",
+      "精密組裝"
+    ]
+  },
+  {
+    "id": "OHTAKE-SSI-M",
+    "brand": "OHTAKE",
+    "category": "自動螺絲供料機",
+    "category_en": "Automatic Screw Feeders",
+    "subcategory": "薄型圓盤式系列",
+    "subcategory_en": "Slim Disc Series",
+    "model": "SSI-M/SSI-R Series",
+    "name_zh": "SSI-M/SSI-R系列 薄型圓盤式自動螺絲供料機",
+    "description": "OHTAKE SSI-M/SSI-R series slim disc-type screw feeder combining compact design with high reliability",
+    "specs": {
+      "type": "screw feeder",
+      "brand": "OHTAKE",
+      "series": "SSI",
+      "design": "slim disc"
+    },
+    "url": "https://www.toposc.com/product-screw-feeders-ohtake-ssi",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~155/OHTAKE-SSI.webp",
+    "tags": [
+      "OHTAKE",
+      "QUICHER",
+      "SSI",
+      "slim disc",
+      "compact",
+      "screw feeder",
+      "薄型圓盤式"
+    ],
+    "industry_tags": [
+      "electronics",
+      "general manufacturing"
+    ],
+    "description_zh": "SSI-M/SSI-R系列 薄型圓盤式自動螺絲供料機",
+    "specs_zh": {
+      "type": "螺絲供料機",
+      "brand": "OHTAKE",
+      "series": "SSI",
+      "design": "薄型碟片式"
+    },
+    "tags_zh": [
+      "OHTAKE",
+      "QUICHER",
+      "SSI",
+      "slim disc",
+      "緊湊型",
+      "螺絲供料機",
+      "薄型圓盤式"
+    ],
+    "industry_tags_zh": [
+      "電子組裝",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "OHTAKE-FM",
+    "brand": "OHTAKE",
+    "category": "自動螺絲供料機",
+    "category_en": "Automatic Screw Feeders",
+    "subcategory": "計數型系列",
+    "subcategory_en": "Counting Series",
+    "model": "FM Series",
+    "name_zh": "FM系列 定量計數型自動螺絲供料機",
+    "description": "OHTAKE FM series counting-type screw feeder with precise quantity control for quality assurance",
+    "specs": {
+      "type": "screw feeder",
+      "brand": "OHTAKE",
+      "series": "FM",
+      "feature": "counting"
+    },
+    "url": "https://www.toposc.com/product-screw-feeders-ohtake-fm",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~155/OHTAKE-FM.webp",
+    "tags": [
+      "OHTAKE",
+      "QUICHER",
+      "FM",
+      "counting",
+      "quantity control",
+      "screw feeder",
+      "計數型供料機"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "precision assembly",
+      "quality control"
+    ],
+    "description_zh": "FM系列 定量計數型自動螺絲供料機",
+    "specs_zh": {
+      "type": "螺絲供料機",
+      "brand": "OHTAKE",
+      "series": "FM",
+      "feature": "計數"
+    },
+    "tags_zh": [
+      "OHTAKE",
+      "QUICHER",
+      "FM",
+      "counting",
+      "quantity control",
+      "螺絲供料機",
+      "計數型供料機"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "精密組裝",
+      "品質管控"
+    ]
+  },
+  {
+    "id": "OHTAKE-LS",
+    "brand": "OHTAKE",
+    "category": "自動螺絲供料機",
+    "category_en": "Automatic Screw Feeders",
+    "subcategory": "大型長螺絲系列",
+    "subcategory_en": "Large Long Screw Series",
+    "model": "LS/LV/LF Series",
+    "name_zh": "LS/LV/LF 系列 大型長螺絲自動供料機",
+    "description": "OHTAKE LS/LV/LF series large-capacity feeder for long and heavy fasteners in industrial applications",
+    "specs": {
+      "type": "screw feeder",
+      "brand": "OHTAKE",
+      "series": "LS/LV/LF",
+      "capacity": "large",
+      "application": "long fasteners"
+    },
+    "url": "https://www.toposc.com/product-screw-feeders-ohtake-ls",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~155/OHTAKE-LS.webp",
+    "tags": [
+      "OHTAKE",
+      "QUICHER",
+      "LS",
+      "LV",
+      "LF",
+      "large capacity",
+      "long screws",
+      "screw feeder",
+      "大型長螺絲"
+    ],
+    "industry_tags": [
+      "heavy industry",
+      "automotive",
+      "industrial assembly"
+    ],
+    "description_zh": "LS/LV/LF 系列 大型長螺絲自動供料機",
+    "specs_zh": {
+      "type": "螺絲供料機",
+      "brand": "OHTAKE",
+      "series": "LS/LV/LF",
+      "capacity": "大型",
+      "application": "長螺絲"
+    },
+    "tags_zh": [
+      "OHTAKE",
+      "QUICHER",
+      "LS",
+      "LV",
+      "LF",
+      "large capacity",
+      "long screws",
+      "螺絲供料機",
+      "大型長螺絲"
+    ],
+    "industry_tags_zh": [
+      "重工業",
+      "汽車製造",
+      "工業組裝"
+    ]
+  },
+  {
+    "id": "OHTAKE-HOPPER",
+    "brand": "OHTAKE",
+    "category": "自動螺絲供料機",
+    "category_en": "Automatic Screw Feeders",
+    "subcategory": "螺絲料倉",
+    "subcategory_en": "Screw Hoppers",
+    "model": "Screw Hopper",
+    "name_zh": "螺絲料倉",
+    "description": "OHTAKE screw hopper for bulk fastener storage and gravity-fed supply to automatic feeders",
+    "specs": {
+      "type": "hopper",
+      "brand": "OHTAKE",
+      "function": "storage and supply"
+    },
+    "url": "https://www.toposc.com/product-screw-feeders-ohtake-hopper",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~134/product~140/product~155/feature.webp",
+    "tags": [
+      "OHTAKE",
+      "QUICHER",
+      "hopper",
+      "storage",
+      "bulk supply",
+      "screw hopper",
+      "料倉"
+    ],
+    "industry_tags": [
+      "general manufacturing",
+      "electronics",
+      "assembly"
+    ],
+    "description_zh": "OHTAKE 螺絲料斗，大容量螺絲儲存搭配供料機使用，延長無人供料時間。",
+    "specs_zh": {
+      "type": "hopper",
+      "brand": "OHTAKE",
+      "function": "儲存供料"
+    },
+    "tags_zh": [
+      "OHTAKE",
+      "QUICHER",
+      "hopper",
+      "storage",
+      "bulk supply",
+      "screw hopper",
+      "料倉"
+    ],
+    "industry_tags_zh": [
+      "一般製造業",
+      "電子組裝",
+      "組裝產業"
+    ]
+  },
+  {
+    "id": "CASUN-C2-22C",
+    "brand": "CASUN",
+    "category": "AGV自動無人搬運車",
+    "category_en": "Automated Guided Vehicles",
+    "subcategory": "C2潛伏舉升式AGV",
+    "subcategory_en": "C2 Lifting AGV",
+    "model": "C2-22C",
+    "name_zh": "C2-22C 雙向潛伏舉升式AGV",
+    "description": "CASUN C2-22C bi-directional AGV with integrated lifting capability for pallet and load handling",
+    "specs": {
+      "type": "AGV",
+      "series": "C2",
+      "model": "C2-22C",
+      "direction": "bi-directional",
+      "feature": "lifting"
+    },
+    "url": "https://www.toposc.com/product-agv-c2-22c",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~135/product~142/casun-c2-23c-1.webp",
+    "tags": [
+      "CASUN",
+      "C2",
+      "AGV",
+      "bi-directional",
+      "lifting",
+      "pallet",
+      "搬運車"
+    ],
+    "industry_tags": [
+      "logistics",
+      "warehouse",
+      "general manufacturing"
+    ],
+    "description_zh": "CASUN C2-22C AGV 無人搬運車，小型潛伏車適合狹窄通道。",
+    "specs_zh": {
+      "type": "AGV 無人搬運車",
+      "series": "C2",
+      "model": "C2-22C",
+      "direction": "雙向",
+      "feature": "lifting"
+    },
+    "tags_zh": [
+      "CASUN",
+      "C2",
+      "AGV 無人搬運車",
+      "bi-directional",
+      "提升",
+      "pallet",
+      "搬運車"
+    ],
+    "industry_tags_zh": [
+      "物流業",
+      "倉儲業",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "CASUN-C2-23C",
+    "brand": "CASUN",
+    "category": "AGV自動無人搬運車",
+    "category_en": "Automated Guided Vehicles",
+    "subcategory": "C2潛伏舉升式AGV",
+    "subcategory_en": "C2 Lifting AGV",
+    "model": "C2-23C",
+    "name_zh": "C2-23C 雙向潛伏式升降AGV",
+    "description": "CASUN C2-23C trackless bi-directional AGV with 1000KG lifting capacity for warehouse automation",
+    "specs": {
+      "type": "AGV",
+      "series": "C2",
+      "model": "C2-23C",
+      "lift_capacity": "1000KG",
+      "trackless": true
+    },
+    "url": "https://www.toposc.com/product-agv-c2-23c",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~135/product~142/casun-c2-23c-1.webp",
+    "tags": [
+      "CASUN",
+      "C2",
+      "AGV",
+      "trackless",
+      "lifting",
+      "1000KG",
+      "搬運車"
+    ],
+    "industry_tags": [
+      "logistics",
+      "warehouse",
+      "automation"
+    ],
+    "description_zh": "CASUN C2-23C AGV 無人搬運車，潛伏牽引型適用於廠內物料運送。",
+    "specs_zh": {
+      "type": "AGV 無人搬運車",
+      "series": "C2",
+      "model": "C2-23C",
+      "lift_capacity": "1000KG",
+      "trackless": "是"
+    },
+    "tags_zh": [
+      "CASUN",
+      "C2",
+      "AGV 無人搬運車",
+      "trackless",
+      "提升",
+      "1000KG",
+      "搬運車"
+    ],
+    "industry_tags_zh": [
+      "物流業",
+      "倉儲業",
+      "自動化產業"
+    ]
+  },
+  {
+    "id": "CASUN-C2-26C",
+    "brand": "CASUN",
+    "category": "AGV自動無人搬運車",
+    "category_en": "Automated Guided Vehicles",
+    "subcategory": "C2潛伏舉升式AGV",
+    "subcategory_en": "C2 Lifting AGV",
+    "model": "C2-26C",
+    "name_zh": "C2-26C 雙向潛伏舉升式AGV",
+    "description": "CASUN C2-26C advanced bi-directional underbody lifting AGV for flexible load handling in logistics",
+    "specs": {
+      "type": "AGV",
+      "series": "C2",
+      "model": "C2-26C",
+      "direction": "bi-directional",
+      "lifting": "underbody"
+    },
+    "url": "https://www.toposc.com/product-agv-c2-26c",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~135/product~142/casun-c2-23c-1.webp",
+    "tags": [
+      "CASUN",
+      "C2",
+      "AGV",
+      "bi-directional",
+      "underbody lifting",
+      "advanced",
+      "搬運車"
+    ],
+    "industry_tags": [
+      "logistics",
+      "warehouse",
+      "automation"
+    ],
+    "description_zh": "C2-26C 雙向潛伏舉升式AGV",
+    "specs_zh": {
+      "type": "AGV 無人搬運車",
+      "series": "C2",
+      "model": "C2-26C",
+      "direction": "雙向",
+      "lifting": "車底"
+    },
+    "tags_zh": [
+      "CASUN",
+      "C2",
+      "AGV 無人搬運車",
+      "bi-directional",
+      "underbody lifting",
+      "advanced",
+      "搬運車"
+    ],
+    "industry_tags_zh": [
+      "物流業",
+      "倉儲業",
+      "自動化產業"
+    ]
+  },
+  {
+    "id": "CASUN-C2-36B",
+    "brand": "CASUN",
+    "category": "AGV自動無人搬運車",
+    "category_en": "Automated Guided Vehicles",
+    "subcategory": "C2潛伏舉升式AGV",
+    "subcategory_en": "C2 Lifting AGV",
+    "model": "C2-36B",
+    "name_zh": "C2-36B 全向潛伏舉升式AGV",
+    "description": "CASUN C2-36B omnidirectional underbody lifting AGV for maximum flexibility in warehouse operations",
+    "specs": {
+      "type": "AGV",
+      "series": "C2",
+      "model": "C2-36B",
+      "direction": "omnidirectional",
+      "feature": "underbody lifting"
+    },
+    "url": "https://www.toposc.com/product-agv-c2-36b",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~135/product~142/casun-c2-23c-1.webp",
+    "tags": [
+      "CASUN",
+      "C2",
+      "AGV",
+      "omnidirectional",
+      "underbody lifting",
+      "flexible",
+      "搬運車"
+    ],
+    "industry_tags": [
+      "logistics",
+      "warehouse",
+      "automation"
+    ],
+    "description_zh": "CASUN C2-36B AGV 無人搬運車，背負型設計適合棧板搬運。",
+    "specs_zh": {
+      "type": "AGV 無人搬運車",
+      "series": "C2",
+      "model": "C2-36B",
+      "direction": "全向",
+      "feature": "underbody lifting"
+    },
+    "tags_zh": [
+      "CASUN",
+      "C2",
+      "AGV 無人搬運車",
+      "omnidirectional",
+      "underbody lifting",
+      "flexible",
+      "搬運車"
+    ],
+    "industry_tags_zh": [
+      "物流業",
+      "倉儲業",
+      "自動化產業"
+    ]
+  },
+  {
+    "id": "CASUN-CCS-21",
+    "brand": "CASUN",
+    "category": "AGV自動無人搬運車",
+    "category_en": "Automated Guided Vehicles",
+    "subcategory": "充電系統",
+    "subcategory_en": "Charging Systems",
+    "model": "CCS-21",
+    "name_zh": "CCS-21自動充電站",
+    "description": "CASUN CCS-21 automatic charging station for autonomous AGV fleet management and uptime optimization",
+    "specs": {
+      "type": "charging station",
+      "brand": "CASUN",
+      "automatic": true
+    },
+    "url": "https://www.toposc.com/product-agv-ccs-21",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~135/product~142/casun-ccs-21.webp",
+    "tags": [
+      "CASUN",
+      "CCS-21",
+      "charging station",
+      "automatic",
+      "AGV infrastructure",
+      "充電站"
+    ],
+    "industry_tags": [
+      "logistics",
+      "warehouse",
+      "automation"
+    ],
+    "description_zh": "CCS-21自動充電站",
+    "specs_zh": {
+      "type": "charging station",
+      "brand": "CASUN",
+      "automatic": "是"
+    },
+    "tags_zh": [
+      "CASUN",
+      "CCS-21",
+      "charging station",
+      "automatic",
+      "AGV infrastructure",
+      "充電站"
+    ],
+    "industry_tags_zh": [
+      "物流業",
+      "倉儲業",
+      "自動化產業"
+    ]
+  },
+  {
+    "id": "CASUN-C5-B2",
+    "brand": "CASUN",
+    "category": "AGV自動無人搬運車",
+    "category_en": "Automated Guided Vehicles",
+    "subcategory": "C5搬運式智能叉車",
+    "subcategory_en": "C5 Smart Forklifts",
+    "model": "C5-B2",
+    "name_zh": "C5-B2搬運式智能叉車AGV",
+    "description": "CASUN C5-B2 transport-type smart forklift AGV for palletized load handling in warehouses",
+    "specs": {
+      "type": "AGV forklift",
+      "series": "C5",
+      "model": "C5-B2",
+      "application": "pallet handling"
+    },
+    "url": "https://www.toposc.com/product-agv-c5-b2",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~135/product~142/casun-c5-b2.webp",
+    "tags": [
+      "CASUN",
+      "C5",
+      "forklift",
+      "AGV",
+      "smart",
+      "pallet",
+      "叉車"
+    ],
+    "industry_tags": [
+      "logistics",
+      "warehouse",
+      "general manufacturing"
+    ],
+    "description_zh": "C5-B2搬運式智能叉車AGV",
+    "specs_zh": {
+      "type": "AGV 無人堆高機",
+      "series": "C5",
+      "model": "C5-B2",
+      "application": "pallet handling"
+    },
+    "tags_zh": [
+      "CASUN",
+      "C5",
+      "堆高機",
+      "AGV 無人搬運車",
+      "智能",
+      "pallet",
+      "叉車"
+    ],
+    "industry_tags_zh": [
+      "物流業",
+      "倉儲業",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "CASUN-C5-B6",
+    "brand": "CASUN",
+    "category": "AGV自動無人搬運車",
+    "category_en": "Automated Guided Vehicles",
+    "subcategory": "C5搬運式智能叉車",
+    "subcategory_en": "C5 Smart Forklifts",
+    "model": "C5-B6",
+    "name_zh": "C5-B6搬運式智能叉車AGV",
+    "description": "CASUN C5-B6 advanced transport-type smart forklift AGV with dual-fork configuration for high-volume operations",
+    "specs": {
+      "type": "AGV forklift",
+      "series": "C5",
+      "model": "C5-B6",
+      "forks": "dual"
+    },
+    "url": "https://www.toposc.com/product-agv-c5-b6",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~135/product~142/casun-c5-b2.webp",
+    "tags": [
+      "CASUN",
+      "C5",
+      "forklift",
+      "AGV",
+      "dual-fork",
+      "smart",
+      "叉車"
+    ],
+    "industry_tags": [
+      "logistics",
+      "warehouse",
+      "high-volume manufacturing"
+    ],
+    "description_zh": "C5-B6搬運式智能叉車AGV",
+    "specs_zh": {
+      "type": "AGV 無人堆高機",
+      "series": "C5",
+      "model": "C5-B6",
+      "forks": "dual"
+    },
+    "tags_zh": [
+      "CASUN",
+      "C5",
+      "堆高機",
+      "AGV 無人搬運車",
+      "dual-fork",
+      "智能",
+      "叉車"
+    ],
+    "industry_tags_zh": [
+      "物流業",
+      "倉儲業",
+      "大量生產製造"
+    ]
+  },
+  {
+    "id": "CASUN-C5-D1",
+    "brand": "CASUN",
+    "category": "AGV自動無人搬運車",
+    "category_en": "Automated Guided Vehicles",
+    "subcategory": "C5搬運式智能叉車",
+    "subcategory_en": "C5 Smart Forklifts",
+    "model": "C5-D1",
+    "name_zh": "C5-D1迷你堆垛式雷射叉車AGV",
+    "description": "CASUN C5-D1 mini stacking laser-guided forklift AGV for compact warehouse spaces with precision positioning",
+    "specs": {
+      "type": "AGV forklift",
+      "series": "C5",
+      "model": "C5-D1",
+      "size": "mini",
+      "guidance": "laser",
+      "stacking": true
+    },
+    "url": "https://www.toposc.com/product-agv-c5-d1",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~135/product~142/casun-c5-b2.webp",
+    "tags": [
+      "CASUN",
+      "C5",
+      "forklift",
+      "AGV",
+      "mini",
+      "laser-guided",
+      "stacking",
+      "叉車"
+    ],
+    "industry_tags": [
+      "logistics",
+      "warehouse",
+      "precision"
+    ],
+    "description_zh": "C5-D1迷你堆垛式雷射叉車AGV",
+    "specs_zh": {
+      "type": "AGV 無人堆高機",
+      "series": "C5",
+      "model": "C5-D1",
+      "size": "mini",
+      "guidance": "雷射導引",
+      "stacking": "是"
+    },
+    "tags_zh": [
+      "CASUN",
+      "C5",
+      "堆高機",
+      "AGV 無人搬運車",
+      "mini",
+      "laser-guided",
+      "stacking",
+      "叉車"
+    ],
+    "industry_tags_zh": [
+      "物流業",
+      "倉儲業",
+      "精密產業"
+    ]
+  },
+  {
+    "id": "CASUN-C5-Q4",
+    "brand": "CASUN",
+    "category": "AGV自動無人搬運車",
+    "category_en": "Automated Guided Vehicles",
+    "subcategory": "C5搬運式智能叉車",
+    "subcategory_en": "C5 Smart Forklifts",
+    "model": "C5-Q4",
+    "name_zh": "C5-Q4 前移式叉車AGV",
+    "description": "CASUN C5-Q4 reach-type laser-guided forklift AGV with 1000KG capacity and 1600mm lift height",
+    "specs": {
+      "type": "AGV forklift",
+      "series": "C5",
+      "model": "C5-Q4",
+      "lift_capacity": "1000KG",
+      "lift_height": "1600mm",
+      "guidance": "laser"
+    },
+    "url": "https://www.toposc.com/product-agv-c5-q4",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~135/product~142/casun-c5-b2.webp",
+    "tags": [
+      "CASUN",
+      "C5",
+      "forklift",
+      "AGV",
+      "reach-type",
+      "laser-guided",
+      "1000KG",
+      "叉車"
+    ],
+    "industry_tags": [
+      "logistics",
+      "warehouse",
+      "heavy handling"
+    ],
+    "description_zh": "C5-Q4 前移式叉車AGV",
+    "specs_zh": {
+      "type": "AGV 無人堆高機",
+      "series": "C5",
+      "model": "C5-Q4",
+      "lift_capacity": "1000KG",
+      "lift_height": "1600mm",
+      "guidance": "雷射導引"
+    },
+    "tags_zh": [
+      "CASUN",
+      "C5",
+      "堆高機",
+      "AGV 無人搬運車",
+      "reach-type",
+      "laser-guided",
+      "1000KG",
+      "叉車"
+    ],
+    "industry_tags_zh": [
+      "物流業",
+      "倉儲業",
+      "重物搬運"
+    ]
+  },
+  {
+    "id": "CASUN-C5-Q5",
+    "brand": "CASUN",
+    "category": "AGV自動無人搬運車",
+    "category_en": "Automated Guided Vehicles",
+    "subcategory": "C5搬運式智能叉車",
+    "subcategory_en": "C5 Smart Forklifts",
+    "model": "C5-Q5",
+    "name_zh": "C5-Q5前移式智能叉車AGV",
+    "description": "CASUN C5-Q5 intelligent reach-type forklift AGV with advanced obstacle detection and auto-navigation",
+    "specs": {
+      "type": "reach",
+      "series": "C5",
+      "model": "C5-Q5",
+      "feature": "intelligent navigation"
+    },
+    "url": "https://www.toposc.com/product-agv-c5-q5",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~135/product~142/casun-c5-b2.webp",
+    "tags": [
+      "CASUN",
+      "C5",
+      "forklift",
+      "AGV",
+      "reach-type",
+      "intelligent",
+      "smart",
+      "叉車"
+    ],
+    "industry_tags": [
+      "logistics",
+      "warehouse",
+      "automation"
+    ],
+    "description_zh": "C5-Q5前移式智能叉車AGV",
+    "specs_zh": {
+      "type": "reach",
+      "series": "C5",
+      "model": "C5-Q5",
+      "feature": "intelligent navigation"
+    },
+    "tags_zh": [
+      "CASUN",
+      "C5",
+      "堆高機",
+      "AGV 無人搬運車",
+      "reach-type",
+      "智慧型",
+      "智能",
+      "叉車"
+    ],
+    "industry_tags_zh": [
+      "物流業",
+      "倉儲業",
+      "自動化產業"
+    ]
+  },
+  {
+    "id": "CASUN-C5-P2",
+    "brand": "CASUN",
+    "category": "AGV自動無人搬運車",
+    "category_en": "Automated Guided Vehicles",
+    "subcategory": "C5搬運式智能叉車",
+    "subcategory_en": "C5 Smart Forklifts",
+    "model": "C5-P2",
+    "name_zh": "C5-P2前移式智能叉車AGV",
+    "description": "CASUN C5-P2 compact reach-type smart forklift AGV for efficient space utilization in warehouses",
+    "specs": {
+      "type": "reach",
+      "series": "C5",
+      "model": "C5-P2",
+      "compact": true
+    },
+    "url": "https://www.toposc.com/product-agv-c5-p2",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~135/product~142/casun-c5-b2.webp",
+    "tags": [
+      "CASUN",
+      "C5",
+      "forklift",
+      "AGV",
+      "reach-type",
+      "compact",
+      "smart",
+      "叉車"
+    ],
+    "industry_tags": [
+      "logistics",
+      "warehouse",
+      "general manufacturing"
+    ],
+    "description_zh": "C5-P2前移式智能叉車AGV",
+    "specs_zh": {
+      "type": "reach",
+      "series": "C5",
+      "model": "C5-P2",
+      "compact": "是"
+    },
+    "tags_zh": [
+      "CASUN",
+      "C5",
+      "堆高機",
+      "AGV 無人搬運車",
+      "reach-type",
+      "緊湊型",
+      "智能",
+      "叉車"
+    ],
+    "industry_tags_zh": [
+      "物流業",
+      "倉儲業",
+      "一般製造業"
+    ]
+  },
+  {
+    "id": "CASUN-CRMS",
+    "brand": "CASUN",
+    "category": "AGV自動無人搬運車",
+    "category_en": "Automated Guided Vehicles",
+    "subcategory": "智能管理系統",
+    "subcategory_en": "Management Systems",
+    "model": "CRMS",
+    "name_zh": "CRMS智能控制系統",
+    "description": "CASUN CRMS intelligent control system for comprehensive AGV fleet management and optimization",
+    "specs": {
+      "type": "control system",
+      "brand": "CASUN",
+      "feature": "fleet management",
+      "scope": "comprehensive"
+    },
+    "url": "https://www.toposc.com/product-agv-crms",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~135/product~142/casun-crms.webp",
+    "tags": [
+      "CASUN",
+      "CRMS",
+      "control system",
+      "fleet management",
+      "intelligent",
+      "智能控制系統"
+    ],
+    "industry_tags": [
+      "logistics",
+      "warehouse",
+      "automation"
+    ],
+    "description_zh": "CRMS智能控制系統",
+    "specs_zh": {
+      "type": "control system",
+      "brand": "CASUN",
+      "feature": "fleet management",
+      "scope": "全方位"
+    },
+    "tags_zh": [
+      "CASUN",
+      "CRMS",
+      "control system",
+      "fleet management",
+      "智慧型",
+      "智能控制系統"
+    ],
+    "industry_tags_zh": [
+      "物流業",
+      "倉儲業",
+      "自動化產業"
+    ]
+  },
+  {
+    "id": "CASUN-CWMS",
+    "brand": "CASUN",
+    "category": "AGV自動無人搬運車",
+    "category_en": "Automated Guided Vehicles",
+    "subcategory": "智能管理系統",
+    "subcategory_en": "Management Systems",
+    "model": "CWMS",
+    "name_zh": "CWMS智能倉儲管理系統",
+    "description": "CASUN CWMS intelligent warehouse management system for integrated AGV and inventory control",
+    "specs": {
+      "type": "management system",
+      "brand": "CASUN",
+      "scope": "warehouse",
+      "integration": "inventory"
+    },
+    "url": "https://www.toposc.com/product-agv-cwms",
+    "image": "https://www.toposc.com/storage/architecture/product~126/product~135/casun-cwms.webp",
+    "tags": [
+      "CASUN",
+      "CWMS",
+      "warehouse management",
+      "inventory control",
+      "intelligent system",
+      "倉儲管理系統"
+    ],
+    "industry_tags": [
+      "logistics",
+      "warehouse",
+      "automation"
+    ],
+    "description_zh": "CWMS智能倉儲管理系統",
+    "specs_zh": {
+      "type": "management system",
+      "brand": "CASUN",
+      "scope": "倉儲",
+      "integration": "庫存管理"
+    },
+    "tags_zh": [
+      "CASUN",
+      "CWMS",
+      "warehouse management",
+      "inventory control",
+      "intelligent system",
+      "倉儲管理系統"
+    ],
+    "industry_tags_zh": [
+      "物流業",
+      "倉儲業",
+      "自動化產業"
+    ]
+  }
+]

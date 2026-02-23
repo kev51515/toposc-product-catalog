@@ -1,0 +1,98 @@
+---
+title: Topo S.C. Product Knowledge Base — System Architecture
+---
+graph TD
+    subgraph User["👤 User"]
+        Browser["Browser\nlocalhost:8765"]
+    end
+
+    subgraph Frontend["⚛️ React Frontend (Vite)"]
+        Landing["LandingPage\nMode selector"]
+        SalesMode["Sales Mode"]
+        KMMode["KM Mode"]
+
+        subgraph SalesUI["Sales UI Components"]
+            Header["Header\n(lang, tabs)"]
+            Sidebar["Sidebar\n(brand/category filters)"]
+            SearchBar["SearchBar\n(FTS + industry filter)"]
+            ProductGrid["ProductGrid\n(cards, compare toggle)"]
+            ProductModal["ProductModal\n(tabs: Overview/Features/Specs/Tags)"]
+            CompareView["CompareView\n(side-by-side table)"]
+            IndustryView["IndustryView\n(bundles by industry)"]
+        end
+
+        subgraph KMUI["KM Training Components"]
+            KMDash["KMDashboard"]
+            Explorer["ProductExplorer\n(browse + mark viewed)"]
+            Quiz["QuizSystem\n(10Q random quiz)"]
+            Flashcards["Flashcards\n(flip cards)"]
+            Challenge["SpecChallenge\n(match specs)"]
+            Progress["ProgressTracker\n(scores + history)"]
+        end
+
+        i18n["i18n.js\n(zh-TW / EN)"]
+        useApi["useApi hook\n(fetchApi, imgSrc)"]
+    end
+
+    subgraph Backend["🐍 Flask Backend (port 8765)"]
+        API_search["/api/search\n(FTS5 + boost scoring)"]
+        API_products["/api/products\n(brand / category / industry)"]
+        API_product["/api/product\n(single by id)"]
+        API_brands["/api/brands\n(cross-filter)"]
+        API_cats["/api/categories\n(cross-filter)"]
+        API_industries["/api/industries"]
+        API_compare["/api/compare\n(ids list)"]
+        API_bundle["/api/bundle\n(industry bundles)"]
+        API_img["/api/img\n(image proxy + cache)"]
+        API_stats["/api/stats"]
+    end
+
+    subgraph Data["🗄️ Data Layer"]
+        SQLite[("SQLite DB\ntoposc.db")]
+        FTS5[("FTS5 index\nproducts_fts")]
+        ImgCache["Image Cache\ndata/images/"]
+    end
+
+    subgraph Scripts["🔧 Data Scripts"]
+        Scraper["scrape_products.py\n(rich content from toposc.com)"]
+        FixURLs["fix_urls_and_scrape.py\n(URL correction + re-scrape)"]
+        ImgDL["download_images.py"]
+    end
+
+    Browser -->|HTTP| Frontend
+    Landing -->|mode=sales| SalesMode
+    Landing -->|mode=km| KMMode
+    SalesMode --> SalesUI
+    KMMode --> KMUI
+    SalesUI --> useApi
+    KMUI --> useApi
+    SalesUI --> i18n
+    KMUI --> i18n
+
+    useApi -->|REST JSON| Backend
+    API_search --> SQLite
+    API_search --> FTS5
+    API_products --> SQLite
+    API_product --> SQLite
+    API_brands --> SQLite
+    API_cats --> SQLite
+    API_industries --> SQLite
+    API_compare --> SQLite
+    API_bundle --> SQLite
+    API_img -->|fetch + cache| ImgCache
+    API_img -->|fallback| toposc["toposc.com"]
+    API_stats --> SQLite
+
+    Scraper -->|fetch pages| toposc
+    Scraper -->|write rich data| SQLite
+    FixURLs -->|fix stale URLs| SQLite
+    FixURLs -->|re-scrape| toposc
+    ImgDL -->|download| ImgCache
+
+    SQLite --- FTS5
+
+    style User fill:#e8f4f8,stroke:#2980b9
+    style Frontend fill:#eafaf1,stroke:#27ae60
+    style Backend fill:#fef9e7,stroke:#f39c12
+    style Data fill:#f4ecf7,stroke:#8e44ad
+    style Scripts fill:#fdebd0,stroke:#e67e22

@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Topo S.C. Knowledge Base — Sitemap & Architecture</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.6.1/mermaid.min.js"></script>
+<style>
+  :root {
+    --primary: #2c3e50;
+    --accent: #3498db;
+    --green: #27ae60;
+    --orange: #e67e22;
+    --purple: #8e44ad;
+    --red: #e74c3c;
+    --bg: #f8f9fa;
+    --card: #fff;
+    --border: #e0e0e0;
+    --text: #2c3e50;
+    --text-light: #7f8c8d;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); }
+
+  .page-header {
+    background: var(--primary);
+    color: white;
+    padding: 28px 40px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .page-header h1 { font-size: 1.5rem; font-weight: 700; }
+  .page-header p { font-size: 0.9rem; opacity: 0.75; margin-top: 4px; }
+  .badge {
+    background: rgba(255,255,255,0.15);
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    white-space: nowrap;
+  }
+
+  .tab-bar {
+    background: white;
+    border-bottom: 2px solid var(--border);
+    padding: 0 40px;
+    display: flex;
+    gap: 4px;
+  }
+  .tab {
+    padding: 14px 20px;
+    border: none;
+    background: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-light);
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+  }
+  .tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+  .container { max-width: 1200px; margin: 0 auto; padding: 32px 40px; }
+
+  /* Sitemap grid */
+  .sitemap-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  @media (max-width: 800px) { .sitemap-grid { grid-template-columns: 1fr; } }
+
+  .sm-section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .sm-section.full-width { grid-column: 1 / -1; }
+  .sm-header {
+    padding: 14px 20px;
+    font-weight: 700;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+  }
+  .sm-header.blue   { background: var(--accent); }
+  .sm-header.green  { background: var(--green); }
+  .sm-header.orange { background: var(--orange); }
+  .sm-header.purple { background: var(--purple); }
+  .sm-header.red    { background: var(--red); }
+  .sm-header.dark   { background: var(--primary); }
+
+  .sm-body { padding: 16px 20px; }
+
+  .sm-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .sm-item:last-child { border-bottom: none; }
+  .sm-item-icon { font-size: 1.1rem; flex-shrink: 0; margin-top: 1px; }
+  .sm-item-content { flex: 1; }
+  .sm-item-title { font-weight: 600; font-size: 0.875rem; color: var(--text); }
+  .sm-item-desc { font-size: 0.8rem; color: var(--text-light); margin-top: 2px; }
+  .sm-item-sub { margin-top: 6px; padding-left: 14px; }
+  .sm-sub-item {
+    font-size: 0.78rem;
+    color: var(--text-light);
+    padding: 2px 0;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+  }
+  .sm-sub-item::before { content: '↳'; color: var(--border); }
+
+  .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .tag {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 3px 10px;
+    font-size: 0.75rem;
+    color: var(--text);
+  }
+  .tag.green  { background: #eafaf1; border-color: #a9dfbf; color: var(--green); }
+  .tag.blue   { background: #ebf5fb; border-color: #a9cce3; color: var(--accent); }
+  .tag.orange { background: #fef5e7; border-color: #f9e0b0; color: var(--orange); }
+
+  /* Architecture tab */
+  #arch-tab { display: none; }
+  #arch-tab .mermaid-wrap {
+    background: white;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    padding: 32px;
+    overflow-x: auto;
+  }
+
+  /* File tree */
+  .file-tree {
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.8rem;
+    line-height: 1.7;
+    background: white;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    padding: 20px 24px;
+  }
+  .ft-dir  { color: var(--accent); font-weight: 600; }
+  .ft-file { color: var(--text); }
+  .ft-note { color: var(--text-light); font-style: italic; }
+  .ft-indent { padding-left: 20px; }
+  .ft-new { color: var(--green); font-weight: 600; }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+  }
+  .legend-dot {
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+</style>
+</head>
+<body>
+
+<div class="page-header">
+  <div>
+    <h1>🗺️ Topo S.C. Product Knowledge Base</h1>
+    <p>System Sitemap & Architecture Documentation</p>
+  </div>
+  <div style="margin-left:auto;display:flex;gap:8px;">
+    <span class="badge">108 Products</span>
+    <span class="badge">Flask + React</span>
+    <span class="badge">SQLite FTS5</span>
+  </div>
+</div>
+
+<div class="tab-bar">
+  <button class="tab active" onclick="showTab('sitemap',this)">🗺️ Sitemap</button>
+  <button class="tab" onclick="showTab('arch',this)">🏗️ Architecture</button>
+  <button class="tab" onclick="showTab('files',this)">📁 File Structure</button>
+  <button class="tab" onclick="showTab('api',this)">🔌 API Reference</button>
+</div>
+
+<!-- ═══════════════ SITEMAP TAB ═══════════════ -->
+<div id="sitemap-tab" class="container">
+  <div class="sitemap-grid">
+
+    <!-- Landing -->
+    <div class="sm-section">
+      <div class="sm-header blue">🏠 Landing Page</div>
+      <div class="sm-body">
+        <div class="sm-item">
+          <span class="sm-item-icon">🚀</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">Mode Selector</div>
+            <div class="sm-item-desc">Entry point — choose Sales or Knowledge Management mode</div>
+            <div class="sm-item-sub">
+              <div class="sm-sub-item">Sales Portal (業務系統)</div>
+              <div class="sm-sub-item">Knowledge Management (知識管理)</div>
+            </div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">🌐</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">Language Toggle</div>
+            <div class="sm-item-desc">Bilingual: 繁體中文 / English</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sales Mode -->
+    <div class="sm-section">
+      <div class="sm-header green">💼 Sales Mode</div>
+      <div class="sm-body">
+        <div class="sm-item">
+          <span class="sm-item-icon">🔍</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">Browse Tab — Product Grid</div>
+            <div class="sm-item-desc">Card grid with brand/category filters + full-text search</div>
+            <div class="sm-item-sub">
+              <div class="sm-sub-item">Sidebar: brand + category cross-filters</div>
+              <div class="sm-sub-item">SearchBar: FTS + industry dropdown</div>
+              <div class="sm-sub-item">Active filter chips with clear buttons</div>
+            </div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">📋</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">Product Modal</div>
+            <div class="sm-item-desc">4 tabs per product</div>
+            <div class="sm-item-sub">
+              <div class="sm-sub-item">概覽/Overview — image + rich intro text</div>
+              <div class="sm-sub-item">產品特性/Features — bullet points</div>
+              <div class="sm-sub-item">規格/Specs — detailed table</div>
+              <div class="sm-sub-item">標籤/Tags — product + industry tags</div>
+            </div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">⚖️</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">Compare Tab</div>
+            <div class="sm-item-desc">Side-by-side spec comparison (up to 4 products)</div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">🏭</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">Industry Solutions Tab</div>
+            <div class="sm-item-desc">Product bundles grouped by industry (19 industries)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- KM Mode -->
+    <div class="sm-section">
+      <div class="sm-header purple">🎓 Knowledge Management Mode</div>
+      <div class="sm-body">
+        <div class="sm-item">
+          <span class="sm-item-icon">🗺️</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">Product Explorer</div>
+            <div class="sm-item-desc">Guided browsing — mark products as viewed, track progress</div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">❓</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">Quiz System</div>
+            <div class="sm-item-desc">10-question random quiz, filter by brand/category</div>
+            <div class="sm-item-sub">
+              <div class="sm-sub-item">Identify model from image</div>
+              <div class="sm-sub-item">Match brand to product name</div>
+              <div class="sm-sub-item">History + score tracking</div>
+            </div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">🃏</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">Flashcards</div>
+            <div class="sm-item-desc">Flip cards: model/image → full specs. Mark known/unknown</div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">🏆</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">Spec Challenge</div>
+            <div class="sm-item-desc">Advanced: identify product from spec clues</div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">📊</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">Progress Tracker</div>
+            <div class="sm-item-desc">Overall learning score, quiz/flashcard/challenge history</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Backend API -->
+    <div class="sm-section">
+      <div class="sm-header orange">🔌 Backend API Endpoints</div>
+      <div class="sm-body">
+        <div class="sm-item">
+          <span class="sm-item-icon">🔎</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">GET /api/search?q=&amp;limit=&amp;industry=</div>
+            <div class="sm-item-desc">FTS5 full-text search with bilingual expansion + boost scoring</div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">📦</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">GET /api/products?brand=&amp;category=&amp;industry=</div>
+            <div class="sm-item-desc">Filtered product listing, any combination of 3 filters</div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">🏷️</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">GET /api/brands?category= &nbsp; /api/categories?brand=</div>
+            <div class="sm-item-desc">Cross-filtering: returns only items that exist for the given filter</div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">⚖️</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">GET /api/compare?ids=id1,id2,id3</div>
+            <div class="sm-item-desc">Fetch multiple products by ID for side-by-side view</div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">🏭</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">GET /api/bundle?industry=</div>
+            <div class="sm-item-desc">One recommended product per category for the given industry</div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">🖼️</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">GET /api/img?url=</div>
+            <div class="sm-item-desc">Image proxy: local cache first, fallback fetch from toposc.com</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Data Layer -->
+    <div class="sm-section">
+      <div class="sm-header dark">🗄️ Data Layer</div>
+      <div class="sm-body">
+        <div class="sm-item">
+          <span class="sm-item-icon">💾</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">products table</div>
+            <div class="sm-item-desc">Core product data — 108 rows, 17 columns</div>
+            <div class="tag-row">
+              <span class="tag blue">id</span><span class="tag">brand</span>
+              <span class="tag">category / category_en</span><span class="tag">model</span>
+              <span class="tag">name_zh</span><span class="tag">description / description_zh</span>
+              <span class="tag">specs_json / specs_zh_json</span>
+              <span class="tag green">description_zh_rich ★</span>
+              <span class="tag green">features_zh ★</span>
+              <span class="tag green">specs_table_zh ★</span>
+            </div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">🏷️</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">product_tags table</div>
+            <div class="sm-item-desc">Many-to-many: product_id, tag (EN), tag_zh</div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">🏭</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">product_industries table</div>
+            <div class="sm-item-desc">Many-to-many: product_id, industry (EN), industry_zh</div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">🔍</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">products_fts (FTS5 virtual table)</div>
+            <div class="sm-item-desc">Full-text index across name, description, category, tags</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Brands Coverage -->
+    <div class="sm-section">
+      <div class="sm-header red">🏭 Brands & Categories (108 Products)</div>
+      <div class="sm-body">
+        <div class="sm-item">
+          <span class="sm-item-icon">🔩</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">Assembly / Torque Tools</div>
+            <div class="tag-row">
+              <span class="tag">Ingersoll Rand</span><span class="tag">STANLEY</span><span class="tag">HANTAS</span>
+            </div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">💪</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">Arms & Lifting</div>
+            <div class="tag-row">
+              <span class="tag">3arm</span><span class="tag">Ingersoll Rand</span><span class="tag">DOGA</span>
+            </div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">🤖</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">AGV / Transport</div>
+            <div class="tag-row"><span class="tag">CASUN</span></div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">📏</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">Torque Measurement</div>
+            <div class="tag-row"><span class="tag">Crane/BMS</span><span class="tag">BMS/Crane</span><span class="tag">HANTAS</span></div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">🔧</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">Screw Feeders</div>
+            <div class="tag-row"><span class="tag">OHTAKE</span></div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">⚡</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">Electric Servo Press</div>
+            <div class="tag-row"><span class="tag">台達/Delta</span></div>
+          </div>
+        </div>
+        <div class="sm-item">
+          <span class="sm-item-icon">🔗</span>
+          <div class="sm-item-content">
+            <div class="sm-item-title">Accessories / Rivets</div>
+            <div class="tag-row"><span class="tag">OSC</span><span class="tag">Ingersoll Rand</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div style="margin-top:16px;font-size:0.8rem;color:var(--text-light);">
+    ★ Newly scraped fields from toposc.com product pages
+  </div>
+</div>
+
+<!-- ═══════════════ ARCHITECTURE TAB ═══════════════ -->
+<div id="arch-tab" class="container" style="display:none;">
+  <div class="mermaid-wrap">
+    <div class="mermaid">
+graph TD
+    subgraph User["👤 User — Browser localhost:8765"]
+        B["Browser"]
+    end
+
+    subgraph FE["⚛️ React Frontend (Vite)"]
+        LP["LandingPage\nMode selector"]
+        SM["Sales Mode\nBrowse / Compare / Industry"]
+        KM["KM Mode\nExplorer / Quiz / Flashcards"]
+        PM["ProductModal\n4 tabs"]
+        i18n["i18n.js\nbilingual helpers"]
+    end
+
+    subgraph BE["🐍 Flask Backend (port 8765)"]
+        S["/api/search\nFTS5 + scoring"]
+        P["/api/products\nbrand+cat+industry"]
+        PR["/api/product"]
+        BR["/api/brands\ncross-filter"]
+        CA["/api/categories\ncross-filter"]
+        IN["/api/industries"]
+        CO["/api/compare"]
+        BU["/api/bundle"]
+        IM["/api/img\nproxy+cache"]
+    end
+
+    subgraph DB["🗄️ SQLite (data/toposc.db)"]
+        PT["products\n108 rows · 17 cols"]
+        TG["product_tags"]
+        IND["product_industries"]
+        FTS["products_fts\nFTS5 index"]
+        IC["data/images/\ncached images"]
+    end
+
+    subgraph SC["🔧 Scraper Scripts"]
+        SC1["scrape_products.py"]
+        SC2["fix_urls_and_scrape.py"]
+    end
+
+    B -->|HTTP GET| FE
+    LP --> SM & KM
+    SM --> PM
+    FE -->|fetch JSON| BE
+    BE --> DB
+    PT --- FTS
+    PT --- TG
+    PT --- IND
+    IM --> IC
+    IM -->|fallback| EXT["toposc.com"]
+    SC1 --> EXT
+    SC2 --> EXT
+    SC1 -->|write| PT
+    SC2 -->|fix URLs +\nwrite| PT
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ FILES TAB ═══════════════ -->
+<div id="files-tab" class="container" style="display:none;">
+  <div class="file-tree">
+<span class="ft-dir">toposc_knowledge_base_v2/</span>
+<div class="ft-indent">
+  <span class="ft-dir">backend/</span>
+  <div class="ft-indent">
+    <span class="ft-file">app.py</span>  <span class="ft-note">— Flask API server, all endpoints</span><br>
+    <span class="ft-file">scrape_products.py</span>  <span class="ft-note">— scrape toposc.com tab content</span><br>
+    <span class="ft-new">fix_urls_and_scrape.py</span>  <span class="ft-note">— fix stale URLs + re-scrape ★</span>
+  </div>
+  <br>
+  <span class="ft-dir">frontend/src/</span>
+  <div class="ft-indent">
+    <span class="ft-file">App.jsx</span>  <span class="ft-note">— root: mode routing, filter state, compare list</span><br>
+    <span class="ft-file">App.css</span>  <span class="ft-note">— all styles</span><br>
+    <span class="ft-file">i18n.js</span>  <span class="ft-note">— translations (zh-TW / EN), helper fns</span><br>
+    <span class="ft-dir">hooks/</span>
+    <div class="ft-indent">
+      <span class="ft-file">useApi.js</span>  <span class="ft-note">— fetchApi(), imgSrc()</span>
+    </div>
+    <span class="ft-dir">components/</span>
+    <div class="ft-indent">
+      <span class="ft-file">LandingPage.jsx</span>  <span class="ft-note">— mode select screen</span><br>
+      <span class="ft-file">Header.jsx</span>  <span class="ft-note">— nav tabs, lang toggle, back button</span><br>
+      <span class="ft-file">Sidebar.jsx</span>  <span class="ft-note">— brand + category cross-filter lists</span><br>
+      <span class="ft-file">SearchBar.jsx</span>  <span class="ft-note">— text search + industry dropdown</span><br>
+      <span class="ft-file">ProductGrid.jsx</span>  <span class="ft-note">— card grid with lazy images</span><br>
+      <span class="ft-new">ProductModal.jsx</span>  <span class="ft-note">— 4-tab modal (Overview/Features/Specs/Tags) ★</span><br>
+      <span class="ft-file">CompareView.jsx</span>  <span class="ft-note">— side-by-side table for ≤4 products</span><br>
+      <span class="ft-file">IndustryView.jsx</span>  <span class="ft-note">— industry bundle cards</span><br>
+      <span class="ft-dir">km/</span>
+      <div class="ft-indent">
+        <span class="ft-file">KMDashboard.jsx</span>  <span class="ft-note">— KM mode container + tab routing</span><br>
+        <span class="ft-file">ProductExplorer.jsx</span>  <span class="ft-note">— browse + mark-as-viewed</span><br>
+        <span class="ft-file">QuizSystem.jsx</span>  <span class="ft-note">— 10Q quiz with history</span><br>
+        <span class="ft-file">Flashcards.jsx</span>  <span class="ft-note">— flip card deck</span><br>
+        <span class="ft-file">SpecChallenge.jsx</span>  <span class="ft-note">— advanced spec matching game</span><br>
+        <span class="ft-file">ProgressTracker.jsx</span>  <span class="ft-note">— scores + activity log</span>
+      </div>
+    </div>
+  </div>
+  <br>
+  <span class="ft-dir">data/</span>
+  <div class="ft-indent">
+    <span class="ft-file">toposc.db</span>  <span class="ft-note">— SQLite database</span><br>
+    <span class="ft-dir">images/</span>  <span class="ft-note">— cached product images (MD5 filename)</span>
+  </div>
+  <br>
+  <span class="ft-file">start.sh</span>  <span class="ft-note">— start Flask + serve frontend</span><br>
+  <span class="ft-file">requirements.txt</span>  <span class="ft-note">— Flask, etc.</span><br>
+  <span class="ft-new">ARCHITECTURE.mermaid</span>  <span class="ft-note">— architecture diagram source ★</span><br>
+  <span class="ft-new">SITEMAP.html</span>  <span class="ft-note">— this file ★</span>
+</div>
+  </div>
+  <div style="margin-top:12px;font-size:0.8rem;color:var(--text-light);">★ New files added in this session</div>
+</div>
+
+<!-- ═══════════════ API TAB ═══════════════ -->
+<div id="api-tab" class="container" style="display:none;">
+  <div class="sm-section full-width">
+    <div class="sm-header orange">🔌 API Reference</div>
+    <div class="sm-body">
+      <table style="width:100%;border-collapse:collapse;font-size:0.85rem;">
+        <thead>
+          <tr style="border-bottom:2px solid var(--border);">
+            <th style="text-align:left;padding:8px 12px;color:var(--text-light);font-weight:600;">Endpoint</th>
+            <th style="text-align:left;padding:8px 12px;color:var(--text-light);font-weight:600;">Params</th>
+            <th style="text-align:left;padding:8px 12px;color:var(--text-light);font-weight:600;">Returns</th>
+            <th style="text-align:left;padding:8px 12px;color:var(--text-light);font-weight:600;">Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid #f0f0f0;"><td style="padding:10px 12px;font-family:monospace;color:var(--accent);">GET /api/search</td><td style="padding:10px 12px;"><code>q, limit, industry</code></td><td style="padding:10px 12px;">{results[], query, count}</td><td style="padding:10px 12px;color:var(--text-light);">FTS5 + bilingual ZH→EN expansion. Boost on brand/model match. Falls back to LIKE on FTS error.</td></tr>
+          <tr style="border-bottom:1px solid #f0f0f0;background:#fafafa;"><td style="padding:10px 12px;font-family:monospace;color:var(--accent);">GET /api/products</td><td style="padding:10px 12px;"><code>brand, category, industry</code></td><td style="padding:10px 12px;">{products[], count}</td><td style="padding:10px 12px;color:var(--text-light);">Any combination of 3 filters. Industry requires JOIN with product_industries.</td></tr>
+          <tr style="border-bottom:1px solid #f0f0f0;"><td style="padding:10px 12px;font-family:monospace;color:var(--accent);">GET /api/product</td><td style="padding:10px 12px;"><code>id</code></td><td style="padding:10px 12px;">{product}</td><td style="padding:10px 12px;color:var(--text-light);">Single product by ID. Includes tags, industries, all scraped fields.</td></tr>
+          <tr style="border-bottom:1px solid #f0f0f0;background:#fafafa;"><td style="padding:10px 12px;font-family:monospace;color:var(--accent);">GET /api/brands</td><td style="padding:10px 12px;"><code>category?</code></td><td style="padding:10px 12px;">{brands[]}</td><td style="padding:10px 12px;color:var(--text-light);">If category given, returns only brands that carry it. Powers sidebar cross-filter.</td></tr>
+          <tr style="border-bottom:1px solid #f0f0f0;"><td style="padding:10px 12px;font-family:monospace;color:var(--accent);">GET /api/categories</td><td style="padding:10px 12px;"><code>brand?</code></td><td style="padding:10px 12px;">{categories[] {zh,en}}</td><td style="padding:10px 12px;color:var(--text-light);">If brand given, returns only categories that brand carries. Powers sidebar cross-filter.</td></tr>
+          <tr style="border-bottom:1px solid #f0f0f0;background:#fafafa;"><td style="padding:10px 12px;font-family:monospace;color:var(--accent);">GET /api/industries</td><td style="padding:10px 12px;">—</td><td style="padding:10px 12px;">{industries[] {en,zh}}</td><td style="padding:10px 12px;color:var(--text-light);">Full list of 19 industries.</td></tr>
+          <tr style="border-bottom:1px solid #f0f0f0;"><td style="padding:10px 12px;font-family:monospace;color:var(--accent);">GET /api/compare</td><td style="padding:10px 12px;"><code>ids (comma-sep)</code></td><td style="padding:10px 12px;">{products[], count}</td><td style="padding:10px 12px;color:var(--text-light);">Fetch up to 4 products by ID for comparison view.</td></tr>
+          <tr style="border-bottom:1px solid #f0f0f0;background:#fafafa;"><td style="padding:10px 12px;font-family:monospace;color:var(--accent);">GET /api/bundle</td><td style="padding:10px 12px;"><code>industry</code></td><td style="padding:10px 12px;">{bundle[], industry, count}</td><td style="padding:10px 12px;color:var(--text-light);">One product per category for the given industry — industry solution bundle.</td></tr>
+          <tr style="border-bottom:1px solid #f0f0f0;"><td style="padding:10px 12px;font-family:monospace;color:var(--accent);">GET /api/img</td><td style="padding:10px 12px;"><code>url (toposc.com only)</code></td><td style="padding:10px 12px;">image bytes</td><td style="padding:10px 12px;color:var(--text-light);">Local cache first (MD5 filename). Fetches from origin with Referer header on miss.</td></tr>
+          <tr><td style="padding:10px 12px;font-family:monospace;color:var(--accent);">GET /api/stats</td><td style="padding:10px 12px;">—</td><td style="padding:10px 12px;">{total, brands, categories, industries}</td><td style="padding:10px 12px;color:var(--text-light);">Dashboard summary counts.</td></tr>
+        </tbody>
+      </table>
+
+      <div style="margin-top:24px;">
+        <h4 style="font-size:0.875rem;margin-bottom:10px;color:var(--text-light);text-transform:uppercase;letter-spacing:.05em;">Product Object Schema</h4>
+        <pre style="background:#f8f9fa;border:1px solid var(--border);border-radius:6px;padding:16px;font-size:0.78rem;overflow-x:auto;">{
+  "id": "CASUN-C5-D1",
+  "brand": "CASUN",
+  "model": "C5-D1",
+  "name_zh": "C5-D1迷你堆垛式雷射叉車",
+  "category": "AGV自動導引車",
+  "category_en": "AGV",
+  "subcategory": "堆高機", "subcategory_en": "Stacker",
+  "description": "Mini stacking laser forklift",
+  "description_zh": "...",
+  "description_zh_rich": "...",     // ★ scraped full intro paragraph
+  "features_zh": ["特性1", "特性2"],  // ★ scraped feature bullet list
+  "specs_table_zh": {"外形尺寸": "...", "最大負載": "..."},  // ★ scraped spec table
+  "specs": {"payload": "1000kg", ...},
+  "specs_zh": {...},
+  "url": "https://www.toposc.com/product-agv-c5-d1",
+  "image": "https://www.toposc.com/...",
+  "tags": ["forklift", "agv", ...],
+  "tags_zh": ["叉車", "AGV", ...],
+  "industry_tags": ["Warehouse &amp; Logistics", ...],
+  "industry_tags_zh": ["倉儲物流", ...]
+}</pre>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+mermaid.initialize({ startOnLoad: true, theme: 'default', securityLevel: 'loose' });
+
+function showTab(name, btn) {
+  document.querySelectorAll('.container').forEach(el => el.style.display = 'none');
+  document.querySelectorAll('.tab').forEach(el => el.classList.remove('active'));
+  document.getElementById(name + '-tab').style.display = 'block';
+  btn.classList.add('active');
+}
+</script>
+</body>
+</html>
